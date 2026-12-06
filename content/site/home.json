@@ -102,6 +102,22 @@
    "en": "View All Projects",
    "ar": "كل المشاريع"
   },
+  "viewAllCases": {
+   "en": "View all 12 case studies",
+   "ar": "عرض دراسات الحالة الـ 12"
+  },
+  "totalSpend": {
+   "en": "+$547K",
+   "ar": "+547 ألف$"
+  },
+  "totalSpendLabel": {
+   "en": "Total ad spend",
+   "ar": "إجمالي الإنفاق الإعلاني"
+  },
+  "totalSpendNote": {
+   "en": "Across documented USD campaigns",
+   "ar": "عبر الحملات الموثّقة بالدولار"
+  },
   "aboutTitle": {
    "en": "About me",
    "ar": "تعرّف عليّ"
@@ -518,12 +534,12 @@
    {
     "icon": "rocket",
     "big": {
-     "en": "{markets} markets",
-     "ar": "{markets} أسواق"
+     "en": "12 markets",
+     "ar": "12 سوقاً"
     },
     "small": {
-     "en": "Egypt · UAE · Saudi Arabia · Jordan",
-     "ar": "مصر · الإمارات · السعودية · الأردن"
+     "en": "Egypt · UAE · Saudi Arabia · Jordan · Qatar · USA · Canada · UK · Australia · New Zealand · India · Bangladesh",
+     "ar": "مصر · الإمارات · السعودية · الأردن · قطر · أمريكا · كندا · بريطانيا · أستراليا · نيوزيلندا · الهند · بنغلاديش"
     }
    },
    {

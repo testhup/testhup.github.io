@@ -781,6 +781,46 @@ content:
       - name: ar
         label: العربية
         type: string
+    - name: viewAllCases
+      label: View All Cases
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: totalSpend
+      label: Total Spend Badge
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: totalSpendLabel
+      label: Total Spend Label
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: totalSpendNote
+      label: Total Spend Note
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
     - name: aboutTitle
       label: About Title
       type: object

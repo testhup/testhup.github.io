@@ -196,7 +196,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/style.css?v=6">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -224,7 +224,7 @@ ${body}
   <div class="ftr-soc">${socIcons}</div>
 </div><div class="wrap"><small class="ftr-copy">© ${new Date().getFullYear()} ${esc(T(site.name, l))}. ${esc(T(site.footer.copy, l))}</small></div></footer>
 ${consentBar}
-<script src="/assets/js/main.js?v=2" defer></script>
+<script src="/assets/js/main.js?v=3" defer></script>
 </body>
 </html>`;
 }
@@ -282,9 +282,11 @@ function caseCardRich(c, l) {
   <a class="btn outline sm" href="${url(l, 'work', c.slug)}" data-cta="home_case_${c.slug}">${esc(T(L.read, l))} ${ico.arrow}</a></article>`;
 }
 function caseCardPlay(c, l) {
-  const cl = client(c.clientId), shot = (c.screens && c.screens[0]) ? c.screens[0].src : cl.logo;
+  const cl = client(c.clientId), scr = (c.screens && c.screens[0]) ? c.screens[0] : null;
+  const shot = scr ? scr.src : cl.logo;
   const kp = c.kind === 'results' ? c.results[0] : null;
-  return `<a class="pcard" href="${url(l, 'work', c.slug)}"><span class="pc-img">${shot ? `<img src="${shot}" loading="lazy" alt="">` : ''}<span class="pc-tag">${esc(T(c.tag, l))}</span></span><span class="pc-body"><b>${esc(nm(cl, l))}</b>${kp ? `<span class="pc-k"><strong>${esc(T(kp.v, l))}</strong> ${esc(T(kp.l, l))}</span>` : `<small>${esc(T(c.summary, l))}</small>`}<span class="pc-go">${ico.arrow}</span></span></a>`;
+  const cap = scr && scr.caption ? T(scr.caption, l) : '';
+  return `<a class="pcard" href="${url(l, 'work', c.slug)}"><span class="pc-img">${shot ? `<img src="${shot}" loading="lazy" alt="${esc(cap)}">` : ''}<span class="pc-tag">${esc(T(c.tag, l))}</span></span><span class="pc-body"><b>${esc(T(c.title, l))}</b>${kp ? `<span class="pc-k"><strong>${esc(T(kp.v, l))}</strong> ${esc(T(kp.l, l))}</span>` : ''}<small>${esc(T(c.summary, l))}</small>${cap ? `<span class="pc-cap">${esc(cap)}</span>` : ''}<span class="pc-go">${ico.arrow}</span></span></a>`;
 }
 function caseCards(l, kind, opts = {}) {
   return `<div class="cards${opts.feature ? ' feature-first' : ''}">${cases.filter((c) => !kind || c.kind === kind).map((c) => caseCard(c, l)).join('')}</div>`;
@@ -337,7 +339,7 @@ for (const l of LANGS) {
   </div>
 </section>
 <section class="sec" style="padding:0 0 3rem"><div class="wrap"><ul class="stats">${H.stats.map((s) => `<li><span class="st-ico">${ico.statIcons[s.icon] || ''}</span><span><b>${countBig(fillT(T(s.big, l)))}</b><small>${esc(fillT(T(s.small, l)))}</small></span></li>`).join('')}</ul></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients.filter((c) => c.logo))}</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients)}<p style="margin-top:1rem;text-align:center"><a class="btn ghost" href="${url(l, 'work', 'clients')}">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
 <section class="sec alt"><div class="wrap">
   <h2 class="sec-title">${esc(T(H.pillarsTitle, l))}</h2>
   <p class="lead" style="margin-top:.6rem">${esc(T(H.offerLead, l))}</p>
@@ -351,7 +353,10 @@ for (const l of LANGS) {
 <section class="sec" id="results"><div class="wrap">
   <h2 class="sec-title">${esc(T(H.casesTitle, l))}</h2>
   <p class="lead" style="margin-top:.6rem">${esc(T(H.casesLead, l))}</p>
+  <div class="spend-badge"><span class="spend-num">${esc(T(H.totalSpend, l))}</span><span class="spend-txt"><b>${esc(T(H.totalSpendLabel, l))}</b><small>${esc(T(H.totalSpendNote, l))}</small></span></div>
+  <div class="fw-cards">${['daro', 'december-800k', 'dtc-jewelry'].map((s) => { const c = cases.find((x) => x.slug === s); return c ? caseCardPlay(c, l) : ''; }).join('')}</div>
   <div class="proof">${H.proof.map((p) => `<div class="proof-card"><b>${esc(T(p.big, l))}${T(p.unit, l) ? ` <small>${esc(T(p.unit, l))}</small>` : ''}</b><p class="proof-who">${esc(T(p.who, l))}</p><p>${esc(T(p.text, l))}</p></div>`).join('')}</div>
+  <p style="margin-top:1.4rem"><a class="btn ghost" href="${url(l, 'work')}">${esc(T(H.viewAllCases, l))} ${ico.arrow}</a></p>
 </div></section>
 <section class="sec alt"><div class="wrap">
   <h2 class="sec-title">${esc(T(H.sectorsTitle, l))}</h2>
