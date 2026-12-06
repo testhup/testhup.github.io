@@ -247,7 +247,7 @@
   /* ---------- scroll reveal (subtle) ---------- */
   (function () {
     if (!('IntersectionObserver' in w) || (w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-    var sel = '.chal-item,.pillar,.case-card,.rhythm li,.tile.art-card,.cta-band .wrap>*,.about-grid>*,.pl,.cs-sec,.who div,.snap,.site-chip,.logo-strip,.marquee,.rcase,.pcard,.sec-title,.svc6-item,.proof-card,.sector,.site-row,.stats li,.about-simple';
+    var sel = '.chal-item,.pillar,.case-card,.rhythm li,.tile.art-card,.cta-band .wrap>*,.about-grid>*,.pl,.cs-sec,.who div,.snap,.site-chip,.logo-strip,.marquee,.spend-badge,.rcase,.pcard,.sec-title,.svc6-item,.proof-card,.sector,.site-row,.stats li,.about-simple';
     var items = d.querySelectorAll('main ' + sel);
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
