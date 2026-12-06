@@ -43,10 +43,17 @@
    }
   },
   {
+   "id": "tourism",
+   "t": {
+    "en": "Tourism & Travel",
+    "ar": "السياحة والسفر"
+   }
+  },
+  {
    "id": "personal",
    "t": {
-    "en": "Doctors & Personal Brands",
-    "ar": "الأطباء والعلامات الشخصية"
+    "en": "Personal Brands",
+    "ar": "العلامات الشخصية"
    }
   }
  ],

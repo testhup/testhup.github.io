@@ -5410,6 +5410,7 @@ content:
       - retail
       - edu
       - business
+      - tourism
       - personal
   - name: industry
     label: Industry
