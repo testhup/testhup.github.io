@@ -196,7 +196,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=7">
+<link rel="stylesheet" href="/assets/css/style.css?v=8">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -265,14 +265,29 @@ const siteMark = (w, i) => (w.logo ? `<img src="${w.logo}" width="40" height="40
 const sitesIcons = (l, list) => `<div class="sites">${list.map((w, i) => `<a class="site-chip" href="${esc(w.url)}" target="_blank" rel="noopener">${siteMark(w, i)}<span><b>${esc(T(w.name, l))}</b><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></span></a>`).join('')}</div>`;
 const subnav = (l, active) => `<nav class="subnav" aria-label="${esc(T(site.nav.work, l))}">${[['', 'cases'], ['websites', 'websites'], ['ads', 'ads'], ['clients', 'clients']].concat(refs.length ? [['references', 'references']] : []).map(([p, k]) => `<a href="${p ? url(l, 'work', p) : url(l, 'work')}"${k === active ? ' aria-current="page"' : ''}>${esc(T(site.work.sub[k], l))}</a>`).join('')}</nav>`;
 const brandN = Math.floor(clients.length / 10) * 10;
+// Case number in display order (results first, then concepts) — Nahid-style "Case 01".
+const caseOrder = [...cases.filter((c) => c.kind === 'results'), ...cases.filter((c) => c.kind === 'concept')];
+const caseNum = (c) => String(caseOrder.indexOf(c) + 1).padStart(2, '0');
+// Nahid-style case card: screenshot on top, field pill + Case NN, big result headline,
+// metric subline, up to 3 metric pills, "Read case study" link. NO logos anywhere.
 function caseCard(c, l) {
   const cl = client(c.clientId);
-  const kp = c.kind === 'results' ? c.results.slice(0, 2).map((r) => `<div><b>${esc(T(r.v, l))}</b><span>${esc(T(r.l, l))}</span></div>`).join('') : '';
-  return `<a class="case-card" href="${url(l, 'work', c.slug)}">
-  <div class="cc-top">${cl.logo ? `<img class="cc-logo" src="${cl.logo}" width="40" height="40" alt="">` : ''}<span class="cc-client">${esc(nm(cl, l))}</span><span class="chip">${esc(T(c.tag, l))}</span></div>
-  <h3>${esc(T(c.title, l))}</h3>
-  ${kp ? `<div class="mini-kpis">${kp}</div>` : `<p>${esc(T(c.summary, l))}</p>`}
-  <span class="more">${esc(T(site.work.readCase, l))} ${ico.arrow}</span></a>`;
+  const scr = (c.screens && c.screens[0]) ? c.screens[0] : null;
+  const cap = scr && scr.caption ? T(scr.caption, l) : '';
+  const num = l === 'ar' ? `دراسة ${caseNum(c)}` : `Case ${caseNum(c)}`;
+  const top = scr
+    ? `<img src="${scr.src}" loading="lazy" alt="${esc(cap)}">`
+    : (c.kind === 'results' && c.results[0] ? `<span class="nc-noval">${esc(T(c.results[0].v, l))}</span>` : `<span class="nc-word">${esc(nm(cl, l))}</span>`);
+  const pills = c.kind === 'results' ? c.results.slice(0, 3).map((r) => `<span class="nc-pill2"><b>${esc(T(r.v, l))}</b> ${esc(T(r.l, l))}</span>`).join('') : '';
+  return `<a class="ncard" href="${url(l, 'work', c.slug)}">
+  <span class="nc-img">${top}</span>
+  <span class="nc-body">
+  <span class="nc-row"><span class="nc-pill"><i></i>${esc(T(c.tag, l))}</span><span class="nc-num">${num}</span></span>
+  <b class="nc-title">${esc(T(c.title, l))}</b>
+  <small class="nc-sub">${esc(T(c.summary, l))}</small>
+  ${cap ? `<span class="nc-cap">${esc(cap)}</span>` : ''}
+  ${pills ? `<span class="nc-pills">${pills}</span>` : ''}
+  <span class="nc-more">${esc(T(site.work.readCase, l))} ${ico.arrow}</span></span></a>`;
 }
 function caseCardRich(c, l) {
   const cl = client(c.clientId), br = c.brief, L = site.home.caseLabels;
@@ -281,13 +296,7 @@ function caseCardRich(c, l) {
   <div class="rc-res"><span class="rc-res-h">${esc(T(L.result, l))}</span><div class="rc-kpis">${br.res.map((r) => `<div><b>${esc(T(r.v, l))}</b><small>${esc(T(r.l, l))}</small></div>`).join('')}</div></div>
   <a class="btn outline sm" href="${url(l, 'work', c.slug)}" data-cta="home_case_${c.slug}">${esc(T(L.read, l))} ${ico.arrow}</a></article>`;
 }
-function caseCardPlay(c, l) {
-  const cl = client(c.clientId), scr = (c.screens && c.screens[0]) ? c.screens[0] : null;
-  const shot = scr ? scr.src : cl.logo;
-  const kp = c.kind === 'results' ? c.results[0] : null;
-  const cap = scr && scr.caption ? T(scr.caption, l) : '';
-  return `<a class="pcard" href="${url(l, 'work', c.slug)}"><span class="pc-img">${shot ? `<img src="${shot}" loading="lazy" alt="${esc(cap)}">` : ''}<span class="pc-tag">${esc(T(c.tag, l))}</span></span><span class="pc-body"><b>${esc(T(c.title, l))}</b>${kp ? `<span class="pc-k"><strong>${esc(T(kp.v, l))}</strong> ${esc(T(kp.l, l))}</span>` : ''}<small>${esc(T(c.summary, l))}</small>${cap ? `<span class="pc-cap">${esc(cap)}</span>` : ''}<span class="pc-go">${ico.arrow}</span></span></a>`;
-}
+function caseCardPlay(c, l) { return caseCard(c, l); }
 function caseCards(l, kind, opts = {}) {
   return `<div class="cards${opts.feature ? ' feature-first' : ''}">${cases.filter((c) => !kind || c.kind === kind).map((c) => caseCard(c, l)).join('')}</div>`;
 }
