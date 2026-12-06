@@ -493,8 +493,8 @@
   "nameAr": "أساس الذهبي",
   "group": "realestate",
   "industry": {
-   "en": "Real estate",
-   "ar": "عقارات"
+   "en": "Construction & engineering consultancy",
+   "ar": "مقاولات واستشارات هندسية"
   },
   "markets": [
    "UAE",
@@ -983,7 +983,7 @@
   "id": "dr-shereen",
   "name": "Dr. Shereen Elsayed",
   "nameAr": "د. شيرين السيد",
-  "group": "personal",
+  "group": "healthcare",
   "industry": {
    "en": "Doctor",
    "ar": "طبيبة"
@@ -1011,7 +1011,7 @@
   "id": "dr-doaa",
   "name": "Dr. Doaa Zakria",
   "nameAr": "د. دعاء زكريا",
-  "group": "personal",
+  "group": "healthcare",
   "industry": {
    "en": "Doctor",
    "ar": "طبيبة"
@@ -1067,7 +1067,7 @@
   "id": "dr-hesham",
   "name": "Dr. Hesham Abdelkader",
   "nameAr": "د. هشام عبد القادر",
-  "group": "personal",
+  "group": "healthcare",
   "industry": {
    "en": "Doctor",
    "ar": "طبيب"
@@ -1583,7 +1583,7 @@
   "id": "waiatoto",
   "name": "Waiatoto River Safari",
   "nameAr": "واياتوتو ريفر سفاري",
-  "group": "business",
+  "group": "tourism",
   "industry": {
    "en": "Tourism — river safari",
    "ar": "سياحة — رحلات نهرية"
