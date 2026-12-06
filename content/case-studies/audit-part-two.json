@@ -1,0 +1,354 @@
+{
+ "brief": {
+  "ch": {
+   "ar": "تكلفة الشراء مرتفعة، والإبداعات مكررة عبر الحملات، وإعادة الاستهداف تكرر استهداف الجمهور الجديد.",
+   "en": "The cost per purchase was too high, creatives were repeated across campaigns, and retargeting duplicated prospecting."
+  },
+  "did": {
+   "ar": "بسّطنا الهيكل إلى حملة CBO لكل منتج، وكررنا الإبداعات منهجياً، ووضعنا أهدافاً يومية بقواعد آلية.",
+   "en": "We simplified the structure to one CBO per product, iterated creatives systematically, and set daily targets with automated rules."
+  },
+  "res": [
+   {
+    "l": {
+     "ar": "تكلفة الشراء",
+     "en": "Cost per purchase"
+    },
+    "v": {
+     "ar": "34.06$",
+     "en": "$34.06"
+    }
+   },
+   {
+    "l": {
+     "ar": "مشتريات يوليو",
+     "en": "Purchases in July"
+    },
+    "v": {
+     "ar": "1,469",
+     "en": "1,469"
+    }
+   },
+   {
+    "l": {
+     "ar": "عائد الإنفاق على الشراء",
+     "en": "Purchase ROAS"
+    },
+    "v": {
+     "ar": "3.75",
+     "en": "3.75"
+    }
+   }
+  ],
+  "take": {
+   "ar": "بسّط الهيكل، وكرّر الإبداعات، واحكم بالأهداف اليومية — لا بالعائد وحده.",
+   "en": "Simplify the structure, iterate creatives, and judge by daily targets — not by ROAS alone."
+  }
+ },
+ "channels": {
+  "ar": [
+   "إنستجرام",
+   "فيسبوك",
+   "إعلانات ميتا",
+   "شوبيفاي"
+  ],
+  "en": [
+   "Instagram",
+   "Facebook",
+   "Meta Ads",
+   "Shopify"
+  ]
+ },
+ "clientId": "audit-part-two",
+ "emoji": "📊",
+ "kind": "results",
+ "layout": "report",
+ "order": 9,
+ "period": {
+  "ar": "يونيو – يوليو 2024",
+  "en": "June – July 2024"
+ },
+ "results": [
+  {
+   "l": {
+    "ar": "تكلفة الشراء في يوليو 2024، من 50.85 دولاراً",
+    "en": "Cost per purchase in July 2024, from $50.85"
+   },
+   "v": {
+    "ar": "34.06$",
+    "en": "$34.06"
+   }
+  },
+  {
+   "l": {
+    "ar": "عملية شراء في يوليو، من 1,018 (+451)",
+    "en": "Purchases in July, from 1,018 (+451)"
+   },
+   "v": {
+    "ar": "1,469",
+    "en": "1,469"
+   }
+  },
+  {
+   "l": {
+    "ar": "عائد الإنفاق على الشراء في يوليو، من 2.31",
+    "en": "Purchase ROAS in July, from 2.31"
+   },
+   "v": {
+    "ar": "3.75",
+    "en": "3.75"
+   }
+  },
+  {
+   "l": {
+    "ar": "مبيعات شوبيفاي في يوليو (+8%)",
+    "en": "Shopify sales in July (+8%)"
+   },
+   "v": {
+    "ar": "281,396$",
+    "en": "$281,396"
+   }
+  },
+  {
+   "l": {
+    "ar": "طلباً في شوبيفاي في يوليو",
+    "en": "Shopify orders in July"
+   },
+   "v": {
+    "ar": "2,294",
+    "en": "2,294"
+   }
+  }
+ ],
+ "role": {
+  "ar": "مديرة التسويق على الحساب: التدقيق، وإعادة بناء الحملات، والاختبار الإبداعي، والتقارير.",
+  "en": "Marketing manager on the account: audit, campaign rebuild, creative testing and reporting."
+ },
+ "screens": [],
+ "sections": {
+  "approach": {
+   "ar": "ثلاثة إصلاحات: هيكل حملات مبسّط، وتكرار إبداعي منهجي، وأهداف يومية واضحة بقواعد آلية.",
+   "en": "Three fixes: a simplified campaign structure, systematic creative iteration, and clear daily targets with automated rules."
+  },
+  "campaign": {
+   "ar": [
+    "حملة CBO باردة: المنتج الأكثر مبيعاً الأول",
+    "حملة CBO باردة: المنتج الأكثر مبيعاً الثاني",
+    "حملة CBO باردة: العرض الرئيسي",
+    "حملة CBO باردة: الأسواق الجديدة",
+    "كتالوج إعادة استهداف بميزانية منخفضة"
+   ],
+   "en": [
+    "Cold CBO: best-selling item #1",
+    "Cold CBO: best-selling item #2",
+    "Cold CBO: hero offer",
+    "Cold CBO: new markets",
+    "Low-budget retargeting catalog"
+   ]
+  },
+  "challenge": {
+   "ar": "كانت تكلفة الشراء مرتفعة مقارنة بالإنفاق ومتوسط قيمة الطلب، والإبداعات نفسها تُعاد في حملات كثيرة تصل إلى الجمهور نفسه، وذهب 6 آلاف دولار لإعادة الاستهداف بينما كان استهداف الجمهور الجديد يعيد الاستهداف أصلاً. وكانت القرارات تُتخذ على أرقام مدير الإعلانات وحدها لا على الأرقام الصحيحة.",
+   "en": "The cost per purchase was too high for the spend and the average order value, the same creatives were reused across many campaigns reaching the same audience, and $6k had gone to retargeting while prospecting was already retargeting. Decisions were made on Ads Manager numbers alone, not the right numbers."
+  },
+  "creative": {
+   "ar": [
+    "إبداعات جديدة كثيرة لكل منتج رئيسي وللعرض الرئيسي",
+    "العنوان والخطاف نفسهما مع تغيير عنصر واحد — ثم تحسين الفائز",
+    "مفهوم واحد من 4 مفاهيم جديدة أدّى وتوسّع"
+   ],
+   "en": [
+    "Many new creatives per top product and hero offer",
+    "Same headline and hook, change one thing — then improve the winner",
+    "1 of 4 new concepts performed and scaled"
+   ]
+  },
+  "execution": {
+   "ar": [
+    "5 حملات CBO: الأكثر مبيعاً الأول، والأكثر مبيعاً الثاني، والعرض الرئيسي، والأسواق الجديدة، وكتالوج إعادة استهداف بميزانية منخفضة",
+    "اختبار 4 مفاهيم إعلانية جديدة؛ واحد منها أدّى وتوسّع",
+    "قواعد آلية: زيادة الإنفاق 10% مرتين يومياً تحت هدف تكلفة الشراء؛ وإيقاف الإعلانات التي تتجاوز الهدف 20% كل يومين",
+    "بحث في إعلانات المنافسين والعلامات الكبرى للمفاهيم والزوايا"
+   ],
+   "en": [
+    "5 CBO campaigns: best-seller #1, best-seller #2, hero offer, new markets, low-budget retargeting catalog",
+    "4 new ad concepts tested; 1 performed and scaled",
+    "Automated rules: +10% spend twice daily under target CPA; turn off ads 20% above target every 2 days",
+    "Competitor and top-brand ad research for concepts and angles"
+   ]
+  },
+  "impact": {
+   "ar": "يوليو 2024 مقابل يونيو: المشتريات من 1,018 إلى 1,469 (+451)، وتكلفة الشراء من 50.85 إلى 34.06 دولاراً (−16.79 دولاراً)، وعائد الإنفاق على الشراء من 2.31 إلى 3.75، بإنفاق أقل قليلاً (50,035 مقابل 51,765 دولاراً). شوبيفاي في يوليو: مبيعات 281,395.85 دولاراً (+8%)، و2,294 طلباً، ومتوسط قيمة طلب 114.61 دولاراً. ملحوظة: أرقام ميتا المنسوبة تختلف عن إجماليات شوبيفاي — 825 طلباً من 2,294 جاءت من قنوات أخرى أو من الوصول الطبيعي.",
+   "en": "July 2024 vs June: purchases 1,018 → 1,469 (+451), cost per purchase $50.85 → $34.06 (−$16.79), purchase ROAS 2.31 → 3.75, on slightly less spend ($50,035 vs $51,765). Shopify July: $281,395.85 in sales (+8%), 2,294 orders, $114.61 average order value. Note: Meta attribution and Shopify totals differ — 825 of the 2,294 orders came from other channels or organic."
+  },
+  "industry": {
+   "ar": "تجارة إلكترونية بالبيع المباشر (شوبيفاي)",
+   "en": "DTC eCommerce (Shopify)"
+  },
+  "learnings": {
+   "ar": [
+    "منتج واحد وجمهور واحد — لا تخلط الأكثر مبيعاً في حملة واحدة",
+    "حسّن وفق أهداف يومية لا وفق العائد وحده",
+    "القواعد الآلية لا تعمل إلا عندما تكون الأهداف صحيحة"
+   ],
+   "en": [
+    "One product, one audience — don't mix best-sellers in a campaign",
+    "Optimize to daily targets, not to ROAS alone",
+    "Automated rules only work when the targets are right"
+   ]
+  },
+  "overview": {
+   "ar": "علامة بيع مباشر (متوسط قيمة الطلب نحو 110–115 دولاراً) خضع حساب إعلانات فيسبوك الخاص بها للتدقيق. وكان إجمالي إنفاق الحساب وقت التدقيق 105,590.75 دولاراً بعائد 2.34. وبدأ العمل على الحملات في 15 يوليو 2024.",
+   "en": "A DTC brand (average order value ~$110–$115) whose Facebook ad account had been audited. The account's lifetime spend at audit time was $105,590.75 at 2.34 ROAS. Work on the campaigns started on 15 July 2024."
+  },
+  "problem": {
+   "ar": "حملات كثيرة جداً، وإبداعات مكررة، وإنفاق على إعادة الاستهداف يكرر استهداف الجمهور الجديد — دون أهداف يومية واضحة للحكم عليها.",
+   "en": "Too many campaigns, the same creatives, and retargeting spend that duplicated prospecting — with no clear daily targets to judge by."
+  },
+  "solution": {
+   "ar": "هيكل بسيط بجمهور واحد لكل منتج، وتكرار إبداعي بدل تكرار الإبداعات، وأهداف يومية تفرضها قواعد آلية.",
+   "en": "A simple structure with one audience per product, creative iteration instead of creative repetition, and daily targets enforced by automated rules."
+  },
+  "strategy": {
+   "ar": [
+    "حملة CBO باردة لكل منتج من الأكثر مبيعاً وواحدة للعرض الرئيسي — ولا تخلط الأكثر مبيعاً في حملة واحدة",
+    "حملة كتالوج إعادة استهداف بميزانية منخفضة فقط",
+    "تكرار إبداعي: المزيد مما يعمل، ثم تحسين ما يعمل، ثم مفهوم جديد",
+    "أهداف يومية لهامش المساهمة وتكلفة العميل الجديد وتكلفة الشراء والعائد الكلي"
+   ],
+   "en": [
+    "One cold CBO per best-seller and one for the hero offer — never mix best-sellers in one campaign",
+    "A low-budget retargeting catalog campaign only",
+    "Creative iteration: more of what works, then better of what works, then a new concept",
+    "Daily targets for contribution margin, new-customer CPA, CPA and ecosystem ROAS"
+   ]
+  }
+ },
+ "services": [
+  "Meta Ads",
+  "Account Audit",
+  "Creative Testing",
+  "Marketing Automation"
+ ],
+ "slug": "audit-part-two",
+ "source": {
+  "ar": "مدير إعلانات ميتا + شوبيفاي، يوليو 2024",
+  "en": "Meta Ads Manager + Shopify, July 2024"
+ },
+ "summary": {
+  "ar": "بعد تدقيق حساب إعلانات فيسبوك لعلامة بيع مباشر، بدأ إعادة البناء في 15 يوليو 2024. وفي نحو أسبوعين، ارتفعت المشتريات من 1,018 إلى 1,469 مع انخفاض طفيف في الإنفاق.",
+  "en": "After auditing a DTC brand's Facebook ad account, the rebuild started on 15 July 2024. In about two weeks, purchases rose from 1,018 to 1,469 while spend fell slightly."
+ },
+ "tag": {
+  "ar": "البيع المباشر · تدقيق حساب",
+  "en": "DTC · Account Audit"
+ },
+ "title": {
+  "ar": "تدقيق الحساب الإعلاني، الجزء الثاني: خفض تكلفة الشراء من 50.85 إلى 34.06 دولاراً في أسبوعين",
+  "en": "Audited ad account, part two: CPA $50.85 → $34.06 in two weeks"
+ },
+ "visuals": [
+  {
+   "cols": [
+    {
+     "ar": "المقياس",
+     "en": "Metric"
+    },
+    {
+     "ar": "يونيو 2024",
+     "en": "June 2024"
+    },
+    {
+     "ar": "يوليو 2024",
+     "en": "July 2024"
+    }
+   ],
+   "rows": [
+    {
+     "cells": [
+      {
+       "ar": "الإنفاق الإعلاني",
+       "en": "Ad spend"
+      },
+      {
+       "ar": "51,765.16$",
+       "en": "$51,765.16"
+      },
+      {
+       "ar": "50,034.87$",
+       "en": "$50,034.87"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "المشتريات",
+       "en": "Purchases"
+      },
+      {
+       "ar": "1,018",
+       "en": "1,018"
+      },
+      {
+       "ar": "1,469",
+       "en": "1,469"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "تكلفة الشراء",
+       "en": "Cost per purchase"
+      },
+      {
+       "ar": "50.85$",
+       "en": "$50.85"
+      },
+      {
+       "ar": "34.06$",
+       "en": "$34.06"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "عائد الإنفاق على الشراء",
+       "en": "Purchase ROAS"
+      },
+      {
+       "ar": "2.31",
+       "en": "2.31"
+      },
+      {
+       "ar": "3.75",
+       "en": "3.75"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "الوصول",
+       "en": "Reach"
+      },
+      {
+       "ar": "نحو 515,521",
+       "en": "~515,521"
+      },
+      {
+       "ar": "618,482",
+       "en": "618,482"
+      }
+     ]
+    }
+   ],
+   "title": {
+    "ar": "يونيو مقابل يوليو 2024 (مدير إعلانات ميتا)",
+    "en": "June vs July 2024 (Meta Ads Manager)"
+   },
+   "type": "table"
+  }
+ ]
+}

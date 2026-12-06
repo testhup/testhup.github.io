@@ -67,6 +67,7 @@ const ico = {
   social: {
     mail: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>',
     linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.2 2.2 0 0 1 4.4 0V17M12 10v7"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 8H14a2 2 0 0 0-2 2v2.5h3.5l-.5 3h-3V21h-3v-5.5H6v-3h3V10a5 5 0 0 1 5-5h1.5z"/></svg>',
     instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6"/></svg>',
     youtube: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></svg>',
     link: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
@@ -156,7 +157,7 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   const consentBar = (ga || px)
     ? `<div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden><p>${esc(T(site.cookie.text, l))} <a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a></p><div><button type="button" class="btn sm" data-consent="accept">${esc(T(site.cookie.accept, l))}</button> <button type="button" class="btn sm ghost" data-consent="decline">${esc(T(site.cookie.decline, l))}</button></div></div>`
     : '';
-  const soc = [['hub', 'All links'], ['linkedin', 'LinkedIn'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]
+  const soc = [['hub', 'All links'], ['linkedin', 'LinkedIn'], ['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]
     .filter(([k]) => site.links[k])
     .map(([k, n]) => `<a href="${esc(site.links[k])}" rel="noopener" target="_blank">${n}</a>`)
     .join('') +
@@ -166,7 +167,7 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   const fl = (k, lab) => `<a href="${url(l, k)}">${esc(T(lab, l))}</a>`;
   const footNav = [fl('about', site.nav.about), fl('work', site.nav.work), fl('services', site.nav.services), fl('insights', site.nav.insights), fl('contact', site.nav.contact)].join('') + (resources.length ? fl('resources', site.nav.resources) : '') + `<a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a>`;
   const sIc = (href, key, lab, ext = true) => href ? `<a class="soc" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} aria-label="${lab}">${key === 'wa' ? WA_SVG.replace('width="40" height="40"', 'width="22" height="22"') : ico.social[key]}</a>` : '';
-  const socIcons = sIc(site.links.linkedin, 'linkedin', 'LinkedIn') + sIc(site.links.instagram, 'instagram', 'Instagram') + sIc(site.links.youtube, 'youtube', 'YouTube') + sIc(site.links.hub, 'link', 'All links') + sIc(site.links.whatsapp ? `https://wa.me/${site.links.whatsapp.replace(/\D/g, '')}` : '', 'wa', 'WhatsApp') + sIc(site.links.email ? `mailto:${site.links.email}` : '', 'mail', 'Email', false);
+  const socIcons = sIc(site.links.linkedin, 'linkedin', 'LinkedIn') + sIc(site.links.facebook, 'facebook', 'Facebook') + sIc(site.links.instagram, 'instagram', 'Instagram') + sIc(site.links.youtube, 'youtube', 'YouTube') + sIc(site.links.hub, 'link', 'All links') + sIc(site.links.whatsapp ? `https://wa.me/${site.links.whatsapp.replace(/\D/g, '')}` : '', 'wa', 'WhatsApp') + sIc(site.links.email ? `mailto:${site.links.email}` : '', 'mail', 'Email', false);
   const privacyLink = `<a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a>`;
   const colLinks = Object.entries(site.collections).filter(([t]) => extra.some((p) => p.type === t)).map(([t, c]) => `<a href="${url(l, c.folder)}">${esc(T(c.title, l))}</a>`).join('') + resLink + privacyLink;
   return `<!doctype html>
@@ -195,7 +196,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=4">
+<link rel="stylesheet" href="/assets/css/style.css?v=5">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -223,7 +224,7 @@ ${body}
   <div class="ftr-soc">${socIcons}</div>
 </div><div class="wrap"><small class="ftr-copy">© ${new Date().getFullYear()} ${esc(T(site.name, l))}. ${esc(T(site.footer.copy, l))}</small></div></footer>
 ${consentBar}
-<script src="/assets/js/main.js?v=1" defer></script>
+<script src="/assets/js/main.js?v=2" defer></script>
 </body>
 </html>`;
 }
@@ -234,7 +235,7 @@ const breadcrumb = (l, items) => ({
   itemListElement: items.map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: BASE + p })),
 });
 const personLD = (l) => {
-  const sameAs = Object.entries(site.links).filter(([k, v]) => ['linkedin', 'instagram', 'youtube'].includes(k) && v).map(([, v]) => v);
+  const sameAs = Object.entries(site.links).filter(([k, v]) => ['linkedin', 'facebook', 'instagram', 'youtube'].includes(k) && v).map(([, v]) => v);
   return {
     '@context': 'https://schema.org', '@type': 'Person', name: 'Karma Shawky', alternateName: site.name.ar,
     jobTitle: T(site.role, l), description: l === 'ar' ? 'مستشارة نمو واستراتيجية تسويق ومديرة تسويق وشريكة نمو للأعمال' : 'Growth and marketing strategy consultant, marketing manager and business growth partner', ...(site.links.email ? { email: site.links.email } : {}), ...(site.links.whatsapp ? { telephone: '+' + site.links.whatsapp } : {}), url: `${BASE}${url(l)}`, image: `${BASE}/images/karma-hero.webp`,
@@ -254,6 +255,10 @@ function logoItem(c, l) {
   return `<figure class="logo${c.tier === 'featured' ? ' hot' : ''}">${pic}${cap}</figure>`;
 }
 const logoGrid = (l, list) => `<div class="logos">${list.map((c) => logoItem(c, l)).join('')}</div>`;
+const logoMarquee = (l, list) => {
+  const group = list.map((c) => c.logo ? `<img src="${c.logo}" width="72" height="72" loading="lazy" alt="${esc(nm(c, l))}">` : `<span class="mq-word">${esc(nm(c, l))}</span>`).join('');
+  return `<div class="marquee" role="presentation"><div class="marquee-track"><div class="mq-group">${group}</div><div class="mq-group" aria-hidden="true">${group}</div></div></div>`;
+};
 const PAL = ['#E9C34E', '#C8BBA5', '#E4D2A1', '#F3DFA9'];
 const siteIcon = (w, i) => `<span class="sico" style="background:${PAL[i % PAL.length]}" aria-hidden="true">${esc(T(w.name, 'en').trim().charAt(0))}</span>`;
 const siteMark = (w, i) => (w.logo ? `<img src="${w.logo}" width="40" height="40" loading="lazy" alt="">` : siteIcon(w, i));
@@ -332,6 +337,7 @@ for (const l of LANGS) {
   </div>
 </section>
 <section class="sec" style="padding:0 0 3rem"><div class="wrap"><ul class="stats">${H.stats.map((s) => `<li><span class="st-ico">${ico.statIcons[s.icon] || ''}</span><span><b>${countBig(fillT(T(s.big, l)))}</b><small>${esc(fillT(T(s.small, l)))}</small></span></li>`).join('')}</ul></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients.filter((c) => c.logo))}</div></section>
 <section class="sec alt"><div class="wrap">
   <h2 class="sec-title">${esc(T(H.pillarsTitle, l))}</h2>
   <p class="lead" style="margin-top:.6rem">${esc(T(H.offerLead, l))}</p>
@@ -606,6 +612,7 @@ ${ctaBand(l)}`;
   {
     const C = site.contact, L = site.links;
     const direct = [
+      L.whatsapp && `<a href="tel:+${esc(L.whatsapp.replace(/\D/g, ''))}" dir="ltr" data-contact="phone">+20 128 203 0002</a>`,
       L.email && `<a href="mailto:${esc(L.email)}" data-contact="email">${esc(L.email)}</a>`,
       L.hub && `<a href="${esc(L.hub)}" rel="noopener" target="_blank">${l === 'ar' ? 'كل روابطي' : 'All my links'}</a>`,
     ].filter(Boolean).join(' · ');

@@ -1,0 +1,336 @@
+{
+ "brief": {
+  "ch": {
+   "ar": "أكبر شهر للهدايا يحتاج مبيعات قياسية — ونسبة منسوبة يمكن الوثوق بها.",
+   "en": "The biggest gifting month needed record sales — and attribution that could be trusted."
+  },
+  "did": {
+   "ar": "أعدنا استخدام الإبداعات المثبتة مع عرض عيد ميلاد واحد، واتخذنا قرارات الميزانية من إيراد المتجر المباشر.",
+   "en": "We reused proven creatives with one Christmas offer and decided budgets from live store revenue."
+  },
+  "res": [
+   {
+    "l": {
+     "ar": "مبيعات ديسمبر",
+     "en": "December sales"
+    },
+    "v": {
+     "ar": "800 ألف$",
+     "en": "$800k"
+    }
+   },
+   {
+    "l": {
+     "ar": "العائد المدمج على الإنفاق",
+     "en": "Blended ROAS"
+    },
+    "v": {
+     "ar": "10x",
+     "en": "10x"
+    }
+   },
+   {
+    "l": {
+     "ar": "عائد الجمعة السوداء",
+     "en": "Black Friday ROAS"
+    },
+    "v": {
+     "ar": "11.24",
+     "en": "11.24"
+    }
+   }
+  ],
+  "take": {
+   "ar": "أعد استخدام ما يعمل، وأضف العرض، وثق بالإيراد الحقيقي أكثر من نسبة المنصة.",
+   "en": "Reuse what works, add the offer, and trust real revenue over platform attribution."
+  }
+ },
+ "channels": {
+  "ar": [
+   "إنستجرام",
+   "فيسبوك",
+   "إعلانات ميتا",
+   "إعلانات جوجل",
+   "شوبيفاي"
+  ],
+  "en": [
+   "Instagram",
+   "Facebook",
+   "Meta Ads",
+   "Google Ads",
+   "Shopify"
+  ]
+ },
+ "clientId": "december-800k",
+ "emoji": "🎄",
+ "kind": "results",
+ "layout": "report",
+ "order": 10,
+ "period": {
+  "ar": "نوفمبر – ديسمبر 2023",
+  "en": "November – December 2023"
+ },
+ "results": [
+  {
+   "l": {
+    "ar": "مبيعات ديسمبر 2023",
+    "en": "Sales in December 2023"
+   },
+   "v": {
+    "ar": "800 ألف$",
+    "en": "$800k"
+   }
+  },
+  {
+   "l": {
+    "ar": "إجمالي الإنفاق الإعلاني — ميتا 69,772 دولاراً + جوجل نحو 10 آلاف",
+    "en": "Total ad spend — Meta $69,772 + Google ~$10k"
+   },
+   "v": {
+    "ar": "80 ألف$",
+    "en": "$80k"
+   }
+  },
+  {
+   "l": {
+    "ar": "العائد المدمج على الإنفاق",
+    "en": "Blended ROAS"
+   },
+   "v": {
+    "ar": "10x",
+    "en": "10x"
+   }
+  },
+  {
+   "l": {
+    "ar": "عائد الإنفاق في الجمعة السوداء، نوفمبر 2023",
+    "en": "Black Friday ROAS, November 2023"
+   },
+   "v": {
+    "ar": "11.24",
+    "en": "11.24"
+   }
+  },
+  {
+   "l": {
+    "ar": "مشتريات الجمعة السوداء، نوفمبر 2023",
+    "en": "Black Friday purchases, November 2023"
+   },
+   "v": {
+    "ar": "7,210",
+    "en": "7,210"
+   }
+  }
+ ],
+ "role": {
+  "ar": "مديرة التسويق على الحساب: استراتيجية الحملة الموسمية، ومحتوى المؤثرين، وقرارات الميزانية.",
+  "en": "Marketing manager on the account: seasonal campaign strategy, influencer content and budget decisions."
+ },
+ "screens": [],
+ "sections": {
+  "approach": {
+   "ar": "إعادة استخدام أفضل الإبداعات المثبتة وإضافة عرض ديسمبر عليها؛ واتخاذ القرارات من جدول بيانات حي للإنفاق وإيراد شوبيفاي يُحدَّث كل 6 ساعات أثناء التوسع.",
+   "en": "Reuse the proven best-performing creatives and add the December offer on top; decide from a live spreadsheet of spend and Shopify revenue, updated every 6 hours while scaling."
+  },
+  "campaign": {
+   "ar": [
+    "ميتا: حملتان، استهداف واسع، دون حملات إعادة استهداف",
+    "جوجل: إنفاق داعم يقارب 10 آلاف دولار",
+    "محتوى المؤثرين كان المجموعة الإعلانية الأعلى إنفاقاً"
+   ],
+   "en": [
+    "Meta: 2 campaigns, broad, no retargeting",
+    "Google: ~$10k supporting spend",
+    "Influencer content as the top-spending ad set"
+   ]
+  },
+  "challenge": {
+   "ar": "تحويل أكبر شهر للهدايا في السنة إلى مبيعات قياسية دون ابتكار محتوى جديد لكل مناسبة — والحفاظ على صدق القرارات عندما تتأخر نسبة ميتا عن المبيعات الحقيقية.",
+   "en": "Turn the year's biggest gifting month into record sales without inventing new content for every event — and keep decisions honest when Meta's attribution lags behind real sales."
+  },
+  "creative": {
+   "ar": [
+    "إعلانات محتوى من المستخدمين كانت تعمل أصلاً",
+    "6 فيديوهات لمؤثر مقابل 1,500 دولار",
+    "أفضل إعلانات الصور في السنة مع إضافة نص العرض عليها"
+   ],
+   "en": [
+    "General UGC ads already running",
+    "6 influencer videos for $1,500",
+    "Best image ads of the year with the offer text added"
+   ]
+  },
+  "execution": {
+   "ar": [
+    "حملتان (جمهور رجال / جمهور نساء)، وكل المجموعات الإعلانية باستهداف واسع، دون حملات إعادة استهداف",
+    "21 إعلاناً: 3 فيديوهات ونسختان وعنوانان لكل مجموعة إعلانية",
+    "أفضل إعلانات الصور في السنة أُعيد استخدامها مع إضافة نص العرض",
+    "جدول بيانات يُحدَّث مرتين يومياً على الأقل بالإنفاق والإيراد والمشتريات والعملاء الجدد وعائد الإنفاق وتكلفة الشراء"
+   ],
+   "en": [
+    "2 campaigns (male / female audiences), all ad sets broad targeting, no retargeting campaigns",
+    "21 ads: 3 videos, 2 copies, 2 headlines per ad set",
+    "Best image ads of the year reused with the offer text added",
+    "Spreadsheet updated at least twice a day with spend, revenue, purchases, new customers, eROAS and blended CPA"
+   ]
+  },
+  "impact": {
+   "ar": "ديسمبر 2023: مبيعات 800 ألف دولار بإنفاق إعلاني يقارب 80 ألف دولار (ميتا 69,771.69 دولاراً + جوجل نحو 10 آلاف دولار) — عائد مدمج 10 أضعاف. وتفوّق عرض ديسمبر على نوفمبر والجمعة السوداء بنحو 3 أضعاف، كما ورد في شرح الحملة. وللمرجع، تُظهر لقطة الجمعة السوداء الموثّقة (نوفمبر 2023) 7,210 مشتريات وإنفاق 19,103.51 دولاراً وعائد 11.24 وتكلفة 2.65 دولاراً للشراء. ملحوظة: أرقام ديسمبر مأخوذة من شرح الحملة — فلم تُحفَظ لقطاته — والرابط بين حالة ديسمبر ولقطة الجمعة السوداء كعلامة واحدة غير مؤكد (مبيعات ديسمبر كانت 3.73 أضعاف إيراد الجمعة السوداء إن كانت العلامة نفسها).",
+   "en": "December 2023: $800k in sales on about $80k of ad spend (Meta $69,771.69 + Google ~$10k) — a 10x blended ROAS. The December offer outperformed November and Black Friday by almost 3x, as reported in the campaign write-up. For reference, the verified Black Friday screenshot (November 2023) shows 7,210 purchases, $19,103.51 spend, 11.24 ROAS and $2.65 per purchase. Note: the December figures come from the campaign write-up — its screenshots were not saved — and the same-brand link between the December case and the Black Friday screenshot is unconfirmed (December sales were 3.73x the Black Friday revenue if it is the same brand)."
+  },
+  "industry": {
+   "ar": "تجارة إلكترونية بالبيع المباشر",
+   "en": "DTC eCommerce"
+  },
+  "learnings": {
+   "ar": [
+    "أعد استخدام ما يعمل وأضف العرض عليه — لا تبتكر محتوى جديداً لكل مناسبة",
+    "الرقم الوحيد المؤكد 100% على منصات الإعلانات هو الإنفاق — راجع إيراد المتجر الحقيقي",
+    "حدّث الأرقام كل 6 ساعات أثناء التوسع"
+   ],
+   "en": [
+    "Reuse what already works and add the offer on top — don't invent new content for every event",
+    "The only 100% accurate number on ad platforms is spend — check real store revenue",
+    "Update the numbers every 6 hours while scaling"
+   ]
+  },
+  "overview": {
+   "ar": "دفعة ديسمبر 2023 لعلامة بيع مباشر، مبنية على رسالة واحدة: «اطلب حتى تاريخ X واستلم قبل عيد الميلاد» — هدية لنفسك أو لمن تحب.",
+   "en": "A DTC brand's December 2023 push, built on one message: 'Order until X date and receive it before Christmas' — a gift for yourself or a loved one."
+  },
+  "problem": {
+   "ar": "أظهرت ميتا نحو 5 آلاف عملية شراء بينما أظهر شوبيفاي 10 آلاف. وكانت النسبة متأخرة وغير صحيحة تماماً، فلم يكن ممكناً الاعتماد على مدير الإعلانات وحده في قرارات الميزانية.",
+   "en": "Meta showed about 5k purchases while Shopify showed 10k. Attribution was delayed and never fully correct, so budget decisions could not rely on Ads Manager alone."
+  },
+  "solution": {
+   "ar": "إبداعات مثبتة + عرض موسمي واحد واضح + قرارات من الإيراد الحقيقي تُحدَّث كل 6 ساعات.",
+   "en": "Proven creatives + one clear seasonal offer + decisions from real revenue, updated every 6 hours."
+  },
+  "strategy": {
+   "ar": [
+    "رسالة واحدة لديسمبر: اطلب قبل تاريخ X، واستلم قبل عيد الميلاد",
+    "إعادة استخدام أفضل الإبداعات؛ وإضافة العرض عليها",
+    "فيديوهات المؤثرين كمجموعة إعلانية أعلى إنفاقاً (6 فيديوهات مقابل 1,500 دولار)",
+    "القرارات من الإنفاق + إيراد شوبيفاي، لا من مدير الإعلانات وحده"
+   ],
+   "en": [
+    "One message for December: order by X date, receive before Christmas",
+    "Reuse best-performing creatives; add the offer on top",
+    "Influencer videos as the top-spending ad set (6 videos for $1,500)",
+    "Decisions from spend + Shopify revenue, not from Ads Manager alone"
+   ]
+  }
+ },
+ "services": [
+  "Meta Ads",
+  "Google Ads",
+  "Influencer Marketing",
+  "Creative Strategy"
+ ],
+ "slug": "december-800k",
+ "source": {
+  "ar": "شرح الحملة + مدير الإعلانات (لقطة الجمعة السوداء، نوفمبر 2023)",
+  "en": "Campaign write-up + Ads Manager (Black Friday screenshot, Nov 2023)"
+ },
+ "summary": {
+  "ar": "800 ألف دولار مبيعات في ديسمبر بإنفاق إعلاني يقارب 80 ألف دولار (ميتا + جوجل)، مع رسالة هدية عيد الميلاد التي تفوقت على نوفمبر والجمعة السوداء بنحو 3 أضعاف.",
+  "en": "$800k in December sales on about $80k of ad spend (Meta + Google), with the Christmas-gift message outperforming November and Black Friday by almost 3x."
+ },
+ "tag": {
+  "ar": "البيع المباشر · مبيعات موسمية",
+  "en": "DTC · Seasonal Sales"
+ },
+ "title": {
+  "ar": "ديسمبر: 800 ألف دولار مبيعات بإنفاق إعلاني 80 ألف دولار",
+  "en": "December: $800k in sales on $80k of ad spend"
+ },
+ "visuals": [
+  {
+   "cols": [
+    {
+     "ar": "المقياس",
+     "en": "Metric"
+    },
+    {
+     "ar": "ديسمبر 2023",
+     "en": "December 2023"
+    },
+    {
+     "ar": "الجمعة السوداء (نوفمبر 2023)",
+     "en": "Black Friday (Nov 2023)"
+    }
+   ],
+   "rows": [
+    {
+     "cells": [
+      {
+       "ar": "الإنفاق الإعلاني",
+       "en": "Ad spend"
+      },
+      {
+       "ar": "نحو 80,000$",
+       "en": "~$80,000"
+      },
+      {
+       "ar": "19,103.51$",
+       "en": "$19,103.51"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "المبيعات",
+       "en": "Sales"
+      },
+      {
+       "ar": "800,000$",
+       "en": "$800,000"
+      },
+      {
+       "ar": "214,723$",
+       "en": "$214,723"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "عائد الإنفاق",
+       "en": "ROAS"
+      },
+      {
+       "ar": "10x",
+       "en": "10x"
+      },
+      {
+       "ar": "11.24",
+       "en": "11.24"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "المشتريات",
+       "en": "Purchases"
+      },
+      {
+       "ar": "10,000 (شوبيفاي)",
+       "en": "10,000 (Shopify)"
+      },
+      {
+       "ar": "7,210",
+       "en": "7,210"
+      }
+     ]
+    }
+   ],
+   "title": {
+    "ar": "ديسمبر 2023 مقابل الجمعة السوداء (نوفمبر 2023)",
+    "en": "December 2023 vs Black Friday (Nov 2023)"
+   },
+   "type": "table"
+  }
+ ]
+}

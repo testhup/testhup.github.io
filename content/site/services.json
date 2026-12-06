@@ -5,8 +5,8 @@
    "ar": "الخدمات"
   },
   "description": {
-   "en": "Growth and marketing strategy, marketing consulting and audits, monthly marketing management, and performance and growth optimization for businesses in Egypt and the GCC.",
-   "ar": "استراتيجية النمو والتسويق، والاستشارات والمراجعات التسويقية، وإدارة التسويق الشهرية، وتحسين الأداء والنمو لأعمال في مصر والخليج."
+   "en": "Social media management, ads and lead generation, website design, whole-business audits, strategy and analytics, and consulting and monthly management for businesses in Egypt and the GCC.",
+   "ar": "إدارة السوشيال ميديا، والإعلانات وتوليد العملاء، وتصميم المواقع، والمراجعات الشاملة، والاستراتيجية والتحليل، والاستشارات والإدارة الشهرية لأعمال في مصر والخليج."
   },
   "lead": {
    "en": "Strategy and decisions come first. Execution follows from them.",
@@ -14,29 +14,165 @@
   },
   "pillars": [
    {
-    "k": "strategy",
+    "k": "social",
     "t": {
-     "en": "Growth & Marketing Strategy",
-     "ar": "استراتيجية النمو والتسويق"
+     "en": "Social media management",
+     "ar": "إدارة السوشيال ميديا"
     },
     "d": {
-     "en": "Where your business should grow, what to offer, where to promote it, and what to do first.",
-     "ar": "أين ينمو عملك، وماذا تقدم، وأين تعلن عنه، وماذا تفعل أولاً."
+     "en": "Content, designs, Reels, and regular posting for your Instagram, Facebook, and TikTok.",
+     "ar": "محتوى وتصاميم وريلز ونشر منتظم لحساباتك على إنستجرام وفيسبوك وتيك توك."
     },
     "items": {
      "en": [
-      "Positioning and offer",
-      "Channel and budget strategy",
-      "Funnel and customer journey design",
-      "Market entry for Saudi Arabia and the GCC",
-      "Growth roadmap and priorities"
+      "Content planning and calendars",
+      "Designs, Reels and regular posting",
+      "Instagram, Facebook and TikTok",
+      "Community and messages handled",
+      "Monthly reporting and improvements"
      ],
      "ar": [
-      "التموضع والعرض",
-      "استراتيجية القنوات والميزانية",
-      "تصميم مسار التحويل ورحلة العميل",
-      "دخول السوق السعودية وأسواق الخليج",
-      "خارطة طريق النمو وأولوياتها"
+      "تخطيط المحتوى والتقويم",
+      "تصاميم وريلز ونشر منتظم",
+      "إنستجرام وفيسبوك وتيك توك",
+      "إدارة المجتمع والرسائل",
+      "تقارير شهرية وتحسين مستمر"
+     ]
+    },
+    "href": "marketing-management",
+    "cta": {
+     "en": "See monthly management",
+     "ar": "تعرّف على الإدارة الشهرية"
+    },
+    "for": {
+     "en": "Businesses that want their social media handled every day.",
+     "ar": "لأعمال تريد إدارة يومية للسوشيال ميديا."
+    }
+   },
+   {
+    "k": "ads",
+    "t": {
+     "en": "Ads and lead generation",
+     "ar": "الإعلانات وتوليد العملاء"
+    },
+    "d": {
+     "en": "Meta and Google Ads that bring real enquiries and bookings — not just likes.",
+     "ar": "إعلانات ميتا وجوجل تجلب استفسارات وحجوزات حقيقية، لا إعجابات فقط."
+    },
+    "items": {
+     "en": [
+      "Meta and Google Ads",
+      "Lead-generation campaigns",
+      "Landing pages that convert",
+      "Retargeting and budget optimization"
+     ],
+     "ar": [
+      "إعلانات ميتا وجوجل",
+      "حملات توليد العملاء",
+      "صفحات هبوط تحوّل الزائر إلى عميل",
+      "إعادة الاستهداف وتحسين الميزانية"
+     ]
+    },
+    "href": "proposal",
+    "cta": {
+     "en": "Ask for a custom proposal",
+     "ar": "اطلب عرض تعاون مخصص لعملك"
+    },
+    "for": {
+     "en": "Businesses that want real enquiries and bookings from ads.",
+     "ar": "لأعمال تريد استفسارات وحجوزات حقيقية من الإعلانات."
+    }
+   },
+   {
+    "k": "websites",
+    "t": {
+     "en": "Website design",
+     "ar": "تصميم المواقع"
+    },
+    "d": {
+     "en": "I design a clear, fast website that shows your business and turns visitors into customers.",
+     "ar": "أصمم موقعاً واضحاً وسريعاً يعرض عملك ويحوّل الزائر إلى عميل."
+    },
+    "items": {
+     "en": [
+      "Business websites",
+      "Landing pages",
+      "Fast, mobile-first design",
+      "Clear calls to action and WhatsApp conversion"
+     ],
+     "ar": [
+      "مواقع الأعمال",
+      "صفحات الهبوط",
+      "تصميم سريع ومتوافق مع الجوال",
+      "دعوات واضحة للتواصل وتحويل عبر واتساب"
+     ]
+    },
+    "href": "proposal",
+    "cta": {
+     "en": "Ask for a custom proposal",
+     "ar": "اطلب عرض تعاون مخصص لعملك"
+    },
+    "for": {
+     "en": "Businesses whose website does not turn visitors into customers.",
+     "ar": "لأعمال لا يحوّل موقعها الزائر إلى عميل."
+    }
+   },
+   {
+    "k": "audit",
+    "t": {
+     "en": "Whole-business audit",
+     "ar": "مراجعة شاملة لعملك"
+    },
+    "d": {
+     "en": "I review your whole business — marketing, website, and how you sell — and tell you what to fix first.",
+     "ar": "أراجع عملك كله: التسويق والموقع وطريقة البيع، وأقول لك ما الذي يحتاج إلى إصلاح أولاً."
+    },
+    "items": {
+     "en": [
+      "Full marketing audit",
+      "Website and funnel review",
+      "Sales process review",
+      "Priorities: what to fix first"
+     ],
+     "ar": [
+      "مراجعة تسويقية كاملة",
+      "مراجعة الموقع ومسار التحويل",
+      "مراجعة عملية البيع",
+      "أولويات: ما الذي يحتاج إلى إصلاح أولاً"
+     ]
+    },
+    "href": "audit",
+    "cta": {
+     "en": "Ask for a marketing audit",
+     "ar": "اطلب مراجعة تسويقية"
+    },
+    "for": {
+     "en": "Businesses that spend on marketing without a clear return.",
+     "ar": "لأعمال تنفق على التسويق دون عائد واضح."
+    }
+   },
+   {
+    "k": "strategy",
+    "t": {
+     "en": "Strategy and analytics",
+     "ar": "الاستراتيجية والتحليل"
+    },
+    "d": {
+     "en": "Marketing plans, landing pages, and monthly reports — and we improve the results every month.",
+     "ar": "خطط تسويق وصفحات هبوط وتقارير شهرية، ونحسّن النتائج كل شهر."
+    },
+    "items": {
+     "en": [
+      "Marketing plans and roadmaps",
+      "Landing pages and funnels",
+      "Monthly reports and analytics",
+      "Continuous improvement, month after month"
+     ],
+     "ar": [
+      "خطط تسويق وخارطة طريق",
+      "صفحات هبوط ومسارات تحويل",
+      "تقارير وتحليلات شهرية",
+      "تحسين مستمر شهراً بعد شهر"
      ]
     },
     "href": "proposal",
@@ -52,25 +188,25 @@
    {
     "k": "consulting",
     "t": {
-     "en": "Marketing Consulting & Audits",
-     "ar": "الاستشارات والمراجعات التسويقية"
+     "en": "Consulting and monthly management",
+     "ar": "الاستشارات والإدارة الشهرية"
     },
     "d": {
-     "en": "An independent view of your marketing before you spend more.",
-     "ar": "رأي مستقل في تسويقك قبل أن تنفق أكثر."
+     "en": "Independent advice and monthly management of your marketing, coordinating your team, agencies, and freelancers.",
+     "ar": "استشارة مستقلة وإدارة شهرية لتسويقك، وأنسّق الفريق والوكالات والمستقلين."
     },
     "items": {
      "en": [
-      "Marketing audit",
-      "One-hour strategy session",
-      "Growth strategy project",
-      "Vendor and agency review"
+      "Independent marketing advice",
+      "Monthly marketing management",
+      "Team, agency and freelancer coordination",
+      "Monthly review and reporting"
      ],
      "ar": [
-      "مراجعة تسويقية",
-      "جلسة استراتيجية لمدة ساعة",
-      "مشروع استراتيجية نمو",
-      "مراجعة أداء الوكالات والموردين"
+      "استشارة تسويقية مستقلة",
+      "إدارة شهرية للتسويق",
+      "تنسيق الفريق والوكالات والمستقلين",
+      "مراجعة وتقارير شهرية"
      ]
     },
     "href": "consulting",
@@ -79,76 +215,8 @@
      "ar": "تعرّف على الاستشارات"
     },
     "for": {
-     "en": "Businesses that spend on marketing and want an independent view first.",
-     "ar": "لأعمال تنفق على التسويق وتريد رأياً مستقلاً قبل أن تنفق أكثر."
-    }
-   },
-   {
-    "k": "management",
-    "t": {
-     "en": "Marketing Management",
-     "ar": "إدارة التسويق"
-    },
-    "d": {
-     "en": "I lead your marketing month by month, against goals we agree together.",
-     "ar": "أقود تسويقك شهراً بعد شهر، وفق أهداف نتفق عليها معاً."
-    },
-    "items": {
-     "en": [
-      "Growth planning and goals",
-      "Team, agency and freelancer coordination",
-      "Monthly review and reporting",
-      "Lead handling and follow-up"
-     ],
-     "ar": [
-      "تخطيط النمو والأهداف",
-      "تنسيق الفريق والوكالات والمستقلين",
-      "المراجعة والتقارير الشهرية",
-      "إدارة العملاء المحتملين والمتابعة"
-     ]
-    },
-    "href": "marketing-management",
-    "cta": {
-     "en": "See monthly management",
-     "ar": "تعرّف على الإدارة الشهرية"
-    },
-    "for": {
      "en": "Businesses that want one person in charge of their marketing.",
      "ar": "لأعمال تريد مسؤولاً واحداً عن تسويقها."
-    }
-   },
-   {
-    "k": "performance",
-    "t": {
-     "en": "Performance & Growth Optimization",
-     "ar": "الأداء وتحسين النمو"
-    },
-    "d": {
-     "en": "Finding what is not working, and fixing the most important things first.",
-     "ar": "اكتشاف ما لا يعمل بشكل جيد، وإصلاح الأهم أولاً."
-    },
-    "items": {
-     "en": [
-      "Performance analysis and budget allocation",
-      "Conversion rate optimization",
-      "Tracking and reporting setup",
-      "Lead quality improvement"
-     ],
-     "ar": [
-      "تحليل الأداء وتوزيع الميزانية",
-      "تحسين معدل التحويل",
-      "إعداد التتبّع والتقارير",
-      "تحسين جودة العملاء المحتملين"
-     ]
-    },
-    "href": "audit",
-    "cta": {
-     "en": "Ask for a marketing audit",
-     "ar": "اطلب مراجعة تسويقية"
-    },
-    "for": {
-     "en": "Businesses whose ads bring clicks and messages, but no clear return.",
-     "ar": "لأعمال تجلب إعلاناتها نقرات ورسائل، دون عائد واضح."
     }
    }
   ],

@@ -1,28 +1,29 @@
 {
-  "siteUrl": "https://karmashawky.com",
-  "defaultLang": "ar",
-  "links": {
-    "email": "karmashawkyinfo@gmail.com",
-    "whatsapp": "201282030002",
-    "linkedin": "",
-    "instagram": "",
-    "youtube": "",
-    "formAction": "",
-    "hub": "https://push.fm/fl/karmashawky"
-  },
-  "booking": {
-    "mode": "contact",
-    "provider": "",
-    "bookingUrl": "",
-    "paymentUrl": ""
-  },
-  "forms": {
-    "endpoint": "",
-    "sheetsWebhook": "",
-    "notifyEmail": ""
-  },
-  "analytics": {
-    "ga4": "",
-    "metaPixel": ""
-  }
+ "siteUrl": "https://karmashawky.com",
+ "defaultLang": "ar",
+ "links": {
+  "email": "karmashawkyinfo@gmail.com",
+  "whatsapp": "201282030002",
+  "linkedin": "https://www.linkedin.com/in/karma-shawky-417145164",
+  "instagram": "",
+  "youtube": "",
+  "formAction": "",
+  "hub": "https://push.fm/fl/karmashawky",
+  "facebook": "https://facebook.com/karmashawky0"
+ },
+ "booking": {
+  "mode": "contact",
+  "provider": "",
+  "bookingUrl": "",
+  "paymentUrl": ""
+ },
+ "forms": {
+  "endpoint": "",
+  "sheetsWebhook": "",
+  "notifyEmail": ""
+ },
+ "analytics": {
+  "ga4": "",
+  "metaPixel": ""
+ }
 }

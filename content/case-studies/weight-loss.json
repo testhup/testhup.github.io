@@ -1,0 +1,329 @@
+{
+ "brief": {
+  "ch": {
+   "ar": "منتج لخسارة الوزن بدأ بـ 30 دولاراً يومياً — والتوسع السريع يعني عادة قتل الإبداع.",
+   "en": "A weight-loss product started at $30 a day — and fast scaling usually kills the creative."
+  },
+  "did": {
+   "ar": "رفعنا الميزانية بقفزات مدروسة إلى 130 دولاراً يومياً، ووسّعنا أصل الإبداع قبل أن يتعب.",
+   "en": "We raised the budget in measured jumps to $130 a day and widened the creative before it tired."
+  },
+  "res": [
+   {
+    "l": {
+     "ar": "عائد الإنفاق النهائي",
+     "en": "Final ROAS"
+    },
+    "v": {
+     "ar": "5.35",
+     "en": "5.35"
+    }
+   },
+   {
+    "l": {
+     "ar": "المشتريات",
+     "en": "Purchases"
+    },
+    "v": {
+     "ar": "520+",
+     "en": "520+"
+    }
+   },
+   {
+    "l": {
+     "ar": "تكلفة الشراء",
+     "en": "Cost per purchase"
+    },
+    "v": {
+     "ar": "1.57$",
+     "en": "$1.57"
+    }
+   }
+  ],
+  "take": {
+   "ar": "وسّع تدريجياً، ووسّع الإبداع مبكراً، وتعامل مع إشارة انخفاض العائد كحد لا كنهاية.",
+   "en": "Scale in steps, widen the creative early, and treat a ROAS dip as a limit, not the end."
+  }
+ },
+ "channels": {
+  "ar": [
+   "فيسبوك",
+   "إنستجرام",
+   "إعلانات ميتا"
+  ],
+  "en": [
+   "Facebook",
+   "Instagram",
+   "Meta Ads"
+  ]
+ },
+ "clientId": "weight-loss",
+ "emoji": "⚖️",
+ "kind": "results",
+ "layout": "data",
+ "order": 17,
+ "period": {
+  "ar": "نحو 10 أيام (لا تواريخ مذكورة)",
+  "en": "~10 days (no dates stated)"
+ },
+ "results": [
+  {
+   "l": {
+    "ar": "عائد الإنفاق النهائي",
+    "en": "Final ROAS"
+   },
+   "v": {
+    "ar": "5.35",
+    "en": "5.35"
+   }
+  },
+  {
+   "l": {
+    "ar": "المشتريات",
+    "en": "Purchases"
+   },
+   "v": {
+    "ar": "520+",
+    "en": "520+"
+   }
+  },
+  {
+   "l": {
+    "ar": "إجمالي الإنفاق الإعلاني",
+    "en": "Total ad spend"
+   },
+   "v": {
+    "ar": "814.64$",
+    "en": "$814.64"
+   }
+  },
+  {
+   "l": {
+    "ar": "تكلفة الشراء",
+    "en": "Cost per purchase"
+   },
+   "v": {
+    "ar": "1.57$",
+    "en": "$1.57"
+   }
+  },
+  {
+   "l": {
+    "ar": "الوصول",
+    "en": "Reach"
+   },
+   "v": {
+    "ar": "658,113",
+    "en": "658,113"
+   }
+  }
+ ],
+ "role": {
+  "ar": "مديرة التسويق على الحساب: استراتيجية ميتا للتوسع، وتحسين الميزانية، وتحليل الإبداع.",
+  "en": "Marketing manager on the account: Meta scaling strategy, budget optimization and creative analysis."
+ },
+ "screens": [],
+ "sections": {
+  "approach": {
+   "ar": "رفع الميزانية بقفزات مدروسة — 30 ← 90 ← 108 ← 130 دولاراً يومياً — وتوسيع أصل الإبداع قبل أن يتعب، لا بعده.",
+   "en": "Raise the budget in measured jumps — $30 → $90 → $108 → $130 a day — and widen the creative before it tires, not after."
+  },
+  "campaign": {
+   "ar": [
+    "حملات ميتا للشراء",
+    "التوسع بزيادات تدريجية للميزانية"
+   ],
+   "en": [
+    "Meta purchase campaigns",
+    "Scaling with incremental budget increases"
+   ]
+  },
+  "challenge": {
+   "ar": "توسيع منتج لخسارة الوزن من 30 دولاراً يومياً إلى أكثر من أربعة أضعافها دون قتل الإبداع — وفهم إن كانت أرقام ميتا المتفائلة تبرّر الميزانية الأكبر.",
+   "en": "Scale a weight-loss product from $30 a day to more than four times that without killing the creative — and judge whether Meta's optimistic numbers justified the bigger budget."
+  },
+  "creative": {
+   "ar": [
+    "توسيع المجموعة: نسخ ميتا مقترحة في مقاطع ريلز",
+    "استخدام تنويعات الإبداع قبل أن يتعب المبدع الأصلي"
+   ],
+   "en": [
+    "Widening the pool: Meta-suggested variations in reels",
+    "Use creative variations before the original creative tires"
+   ]
+  },
+  "execution": {
+   "ar": [
+    "الأيام 1–3: اختبار بـ 30 دولاراً يومياً — وجدنا الإعلان الفائز",
+    "الأيام 3–5: تضاعف الميزانية 3 مرات إلى 90 دولاراً",
+    "الأيام 5–8: زيادة إلى 108 دولارات",
+    "اليوم 8 فما بعد: زيادة إلى 130 دولاراً",
+    "وسّعنا المجموعة الإبداعية بمقاطع ريلز كما اقترحت ميتا"
+   ],
+   "en": [
+    "Days 1–3: $30/day test — found the winning ad",
+    "Days 3–5: 3× the budget to $90",
+    "Days 5–8: increase to $108",
+    "Day 8+: increase to $130",
+    "Widened the creative pool with reels, as Meta suggested"
+   ]
+  },
+  "impact": {
+   "ar": "عائد نهائي 5.35، و520+ مشتريات، و814.64 دولاراً إنفاقاً، و1.57 دولاراً تكلفة الشراء، ووصول 658,113. والمخطط الزمني متسق: الأيام 1–8 تمثل 594 دولاراً، والباقي نحو يومين بـ 130 دولاراً يومياً — نحو 10 أيام إجمالاً. وأظهرت توصية التوسع من ميتا ميزانية 100 دولار يومياً، واقترحت 238 دولاراً كحد أدنى (مؤشر على عائد مرتفع قبل التوسع)؛ وهي لحظة مختلفة عن الميزانية اليومية النهائية البالغة 130 دولاراً، فلا يُعرض 238 دولاراً كحالة نهائية.",
+   "en": "Final ROAS 5.35, 520+ purchases, $814.64 spend, $1.57 cost per purchase and 658,113 reach. The timeline is consistent: days 1–8 account for $594, the remainder ~1.7 days at $130/day — ~10 days total. Meta's scale recommendation showed a $100/day budget, suggesting $238 as a minimum (an indicator of high ROAS before scaling); that is a different moment from the final $130/day budget, so $238 is not presented as the final state."
+  },
+  "industry": {
+   "ar": "صحة وعافية — منتج لخسارة الوزن",
+   "en": "Health & wellness — weight-loss product"
+  },
+  "learnings": {
+   "ar": [
+    "إذا انخفض العائد عند التوسع، فقد وصلت إلى الحد الحالي للإبداع — لا إلى حد السوق",
+    "وسّع المجموعة الإبداعية قبل إرهاق الإبداع، لا بعده",
+    "إذا استمر التوسع في الأداء، فالإبداع هو الذي يحدد السقف"
+   ],
+   "en": [
+    "If ROAS drops while scaling, you hit the creative's current limit — not the market's",
+    "Widen the creative pool before the creative burns out, not after",
+    "If scaling keeps performing, the creative sets the ceiling"
+   ]
+  },
+  "overview": {
+   "ar": "منتج لخسارة الوزن بلا اسم، بدأ بـ 30 دولاراً يومياً فقط، وتوسّع إلى 130 دولاراً يومياً.",
+   "en": "An unnamed weight-loss product, started at just $30 a day, scaled to $130 a day."
+  },
+  "problem": {
+   "ar": "القفزة من 30 دولاراً يومياً إلى 130 دولاراً يومياً تغمر الإبداع بأربعة أضعاف جمهور جديد — والتكرار الذي يوصل ميتا إلى الموقع يجعل نفس الإعلان يتعبه أسرع.",
+   "en": "Jumping from $30 to $130 a day floods the creative with four times the fresh audience — and the frequency that gets Meta to learn makes the same ad tire faster."
+  },
+  "solution": {
+   "ar": "قفزات مدروسة للميزانية، ومجموعة إبداعية أوسع، وفهم واضح لسبب انخفاض العائد — أهي الميزانية أم الإبداع أم التكرار؟",
+   "en": "Measured budget jumps, a wider creative pool, and a clear read on why ROAS dips — is it the budget, the creative or frequency?"
+  },
+  "strategy": {
+   "ar": [
+    "اختبار بـ 30 دولاراً يومياً حتى يوجد الإعلان الفائز",
+    "توسع بقفزات مدروسة: 90 ← 108 ← 130",
+    "وسّع المجموعة الإبداعية بمقاطع ريلز",
+    "أوقف التوسع عندما ينخفض العائد — وافحص الإبداع والتكرار أولاً"
+   ],
+   "en": [
+    "Test at $30/day until the winning ad is found",
+    "Scale in measured jumps: $90 → $108 → $130",
+    "Widen the creative pool with reels",
+    "Stop scaling when ROAS drops — and check creative and frequency first"
+   ]
+  }
+ },
+ "services": [
+  "Meta Ads",
+  "Scaling",
+  "Creative Strategy"
+ ],
+ "slug": "weight-loss",
+ "source": {
+  "ar": "ملخص نتائج ميتا + توصية التوسع",
+  "en": "Meta results summary + scale recommendation"
+ },
+ "summary": {
+  "ar": "منتج لخسارة الوزن توسّع من 30 دولاراً يومياً إلى 130 دولاراً يومياً في نحو 10 أيام: 520+ مشتريات بعائد نهائي 5.35 وتكلفة شراء 1.57 دولاراً.",
+  "en": "A weight-loss product scaled from $30 a day to $130 a day in ~10 days: 520+ purchases at a final 5.35 ROAS and a $1.57 cost per purchase."
+ },
+ "tag": {
+  "ar": "صحة وعافية · التوسع",
+  "en": "Health & wellness · Scaling"
+ },
+ "title": {
+  "ar": "توسيع منتج لخسارة الوزن: من 30 إلى 130 دولاراً يومياً بعائد 5.35",
+  "en": "Scaling a weight-loss product: $30 to $130 a day at 5.35 ROAS"
+ },
+ "visuals": [
+  {
+   "cols": [
+    {
+     "ar": "اليوم",
+     "en": "Day"
+    },
+    {
+     "ar": "الميزانية اليومية",
+     "en": "Daily budget"
+    },
+    {
+     "ar": "الملاحظة",
+     "en": "Note"
+    }
+   ],
+   "rows": [
+    {
+     "cells": [
+      {
+       "ar": "1–3",
+       "en": "1–3"
+      },
+      {
+       "ar": "30$",
+       "en": "$30"
+      },
+      {
+       "ar": "الاختبار — وجدنا الإعلان الفائز",
+       "en": "Test — found the winning ad"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "3–5",
+       "en": "3–5"
+      },
+      {
+       "ar": "90$",
+       "en": "$90"
+      },
+      {
+       "ar": "تضاعف الميزانية 3 مرات",
+       "en": "3× the budget"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "5–8",
+       "en": "5–8"
+      },
+      {
+       "ar": "108$",
+       "en": "$108"
+      },
+      {
+       "ar": "زيادة تدريجية",
+       "en": "Incremental increase"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "ar": "8+",
+       "en": "8+"
+      },
+      {
+       "ar": "130$",
+       "en": "$130"
+      },
+      {
+       "ar": "الميزانية اليومية النهائية",
+       "en": "Final daily budget"
+      }
+     ]
+    }
+   ],
+   "title": {
+    "ar": "مخطط التوسع",
+    "en": "Scaling timeline"
+   },
+   "type": "table"
+  }
+ ]
+}

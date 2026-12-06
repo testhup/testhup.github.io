@@ -1338,5 +1338,363 @@
   },
   "services": [],
   "source": "monthly reports"
+ },
+ {
+  "id": "daro",
+  "name": "Daro",
+  "nameAr": "دارو",
+  "group": "realestate",
+  "industry": {
+   "en": "Finishing & interiors",
+   "ar": "التشطيبات والديكورات الداخلي"
+  },
+  "markets": [
+   "Egypt"
+  ],
+  "tier": "featured",
+  "caseStudy": "daro",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Finishing & interiors marketing",
+   "ar": "تسويق — التشطيبات والديكورات الداخلي"
+  },
+  "services": [
+   "Meta Ads",
+   "Lead Generation"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "dtc-jewelry",
+  "name": "DTC Jewelry Brand",
+  "nameAr": "علامة مجوهرات للبيع المباشر",
+  "group": "retail",
+  "industry": {
+   "en": "Jewelry eCommerce",
+   "ar": "تجارة مجوهرات إلكترونية"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "dtc-jewelry",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Jewelry eCommerce marketing",
+   "ar": "تسويق — تجارة مجوهرات إلكترونية"
+  },
+  "services": [
+   "Meta Ads",
+   "eCommerce",
+   "Creative Strategy"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "audit-part-two",
+  "name": "Audited Ad Account — Part Two",
+  "nameAr": "حساب إعلاني مُدقَّق — الجزء الثاني",
+  "group": "retail",
+  "industry": {
+   "en": "DTC eCommerce",
+   "ar": "تجارة إلكترونية بالبيع المباشر"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "audit-part-two",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "DTC eCommerce marketing",
+   "ar": "تسويق — تجارة إلكترونية بالبيع المباشر"
+  },
+  "services": [
+   "Meta Ads",
+   "Account Audit",
+   "Creative Strategy"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "december-800k",
+  "name": "December $800k — DTC",
+  "nameAr": "ديسمبر: 800 ألف دولار — بيع مباشر",
+  "group": "retail",
+  "industry": {
+   "en": "DTC eCommerce",
+   "ar": "تجارة إلكترونية بالبيع المباشر"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "december-800k",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "DTC eCommerce marketing",
+   "ar": "تسويق — تجارة إلكترونية بالبيع المباشر"
+  },
+  "services": [
+   "Meta Ads",
+   "Google Ads",
+   "Influencer Marketing"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "mr-posture",
+  "name": "Mr-Posture",
+  "nameAr": "مستر بوستشر",
+  "group": "retail",
+  "industry": {
+   "en": "Dropshipping",
+   "ar": "دروب شيبينغ"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "mr-posture",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Dropshipping marketing",
+   "ar": "تسويق — دروب شيبينغ"
+  },
+  "services": [
+   "Meta Ads",
+   "Dropshipping",
+   "Scaling"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "consulting-funnel",
+  "name": "Consulting Low-Ticket Funnel",
+  "nameAr": "مسار الاستشارات منخفض التكلفة",
+  "group": "business",
+  "industry": {
+   "en": "B2B consulting",
+   "ar": "استشارات أعمال"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "consulting-funnel",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "B2B consulting marketing",
+   "ar": "تسويق — استشارات أعمال"
+  },
+  "services": [
+   "Meta Ads",
+   "Funnel Design",
+   "Lead Generation"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "india-shopify",
+  "name": "Shopify Store — India",
+  "nameAr": "متجر شوبيفاي — الهند",
+  "group": "retail",
+  "industry": {
+   "en": "eCommerce (Shopify)",
+   "ar": "تجارة إلكترونية (شوبيفاي)"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "india-shopify",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "eCommerce (Shopify) marketing",
+   "ar": "تسويق — تجارة إلكترونية (شوبيفاي)"
+  },
+  "services": [
+   "Meta Ads",
+   "eCommerce"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "kitchenware-bangladesh",
+  "name": "Kitchenware — Bangladesh",
+  "nameAr": "أدوات مطبخ — بنغلاديش",
+  "group": "retail",
+  "industry": {
+   "en": "Kitchenware eCommerce",
+   "ar": "تجارة أدوات مطبخ إلكترونية"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "kitchenware-bangladesh",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Kitchenware eCommerce marketing",
+   "ar": "تسويق — تجارة أدوات مطبخ إلكترونية"
+  },
+  "services": [
+   "Meta Ads",
+   "Messenger Sales",
+   "Lead Generation"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "waiatoto",
+  "name": "Waiatoto River Safari",
+  "nameAr": "واياتوتو ريفر سفاري",
+  "group": "business",
+  "industry": {
+   "en": "Tourism — river safari",
+   "ar": "سياحة — رحلات نهرية"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "waiatoto",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Tourism — river safari marketing",
+   "ar": "تسويق — سياحة — رحلات نهرية"
+  },
+  "services": [
+   "Meta Ads",
+   "Lead Generation",
+   "Social Media Management"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "sports-infrastructure",
+  "name": "Sports Infrastructure — Delhi NCR",
+  "nameAr": "بنية تحتية رياضية — دلهي",
+  "group": "realestate",
+  "industry": {
+   "en": "Sports infrastructure",
+   "ar": "بنية تحتية رياضية"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "sports-infrastructure",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Sports infrastructure marketing",
+   "ar": "تسويق — بنية تحتية رياضية"
+  },
+  "services": [
+   "Meta Ads",
+   "Lead Generation"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "weight-loss",
+  "name": "Weight-Loss Product",
+  "nameAr": "منتج لخسارة الوزن",
+  "group": "retail",
+  "industry": {
+   "en": "Health & wellness",
+   "ar": "صحة وعافية"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "weight-loss",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Health & wellness marketing",
+   "ar": "تسويق — صحة وعافية"
+  },
+  "services": [
+   "Meta Ads",
+   "Scaling",
+   "Creative Strategy"
+  ],
+  "source": "portfolio"
+ },
+ {
+  "id": "google-ads-remodeling",
+  "name": "Home Remodeling — Google Ads",
+  "nameAr": "تجديد المنازل — إعلانات جوجل",
+  "group": "realestate",
+  "industry": {
+   "en": "Home remodeling",
+   "ar": "تجديد المنازل"
+  },
+  "markets": [],
+  "tier": "featured",
+  "caseStudy": "google-ads-remodeling",
+  "logo": "",
+  "website": "",
+  "social": "",
+  "role": {
+   "en": "Marketing Manager",
+   "ar": "مديرة التسويق"
+  },
+  "projectType": {
+   "en": "Home remodeling marketing",
+   "ar": "تسويق — تجديد المنازل"
+  },
+  "services": [
+   "Google Ads",
+   "Lead Generation"
+  ],
+  "source": "portfolio"
  }
 ]
