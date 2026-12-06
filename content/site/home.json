@@ -825,6 +825,22 @@
     }
    },
    {
+    "id": "tourism",
+    "icon": "🧭",
+    "t": {
+     "en": "Tourism & travel",
+     "ar": "السياحة والسفر"
+    },
+    "d": {
+     "en": "Marketing that fills tours and experiences with bookings.",
+     "ar": "تسويق يملأ الجولات والتجارب بالحجوزات."
+    },
+    "case": {
+     "en": "Case study: Waiatoto River Safari — 200 qualified leads on a $120 budget.",
+     "ar": "دراسة حالة: واياتوتو ريفر سفاري — 200 عميل محتمل بميزانية 120 دولاراً."
+    }
+   },
+   {
     "id": "retail",
     "icon": "🛍️",
     "t": {
