@@ -107,16 +107,16 @@
    "ar": "عرض دراسات الحالة الـ 12"
   },
   "totalSpend": {
-   "en": "+$547K",
-   "ar": "+547 ألف$"
+   "en": "$1M+",
+   "ar": "مليون دولار+"
   },
   "totalSpendLabel": {
    "en": "Total ad spend",
    "ar": "إجمالي الإنفاق الإعلاني"
   },
   "totalSpendNote": {
-   "en": "Across documented USD campaigns",
-   "ar": "عبر الحملات الموثّقة بالدولار"
+   "en": "Across all campaigns",
+   "ar": "عبر كل الحملات"
   },
   "aboutTitle": {
    "en": "About me",
