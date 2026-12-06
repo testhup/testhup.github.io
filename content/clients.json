@@ -783,8 +783,8 @@
   "nameAr": "درويدكون",
   "group": "business",
   "industry": {
-   "en": "Telecommunication",
-   "ar": "اتصالات"
+   "en": "Developers conference",
+   "ar": "مؤتمر مطورين"
   },
   "markets": [
    "Egypt"
@@ -799,8 +799,8 @@
    "ar": "مديرة التسويق"
   },
   "projectType": {
-   "en": "Telecommunication",
-   "ar": "اتصالات"
+   "en": "Developers conference",
+   "ar": "مؤتمر مطورين"
   },
   "services": [],
   "source": "portfolio"
