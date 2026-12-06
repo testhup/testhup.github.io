@@ -17,8 +17,8 @@
    "ar": "دراسات حالة موثقة بتقارير"
   },
   "highlights": {
-   "en": "Project highlights",
-   "ar": "لمحات من المشاريع"
+   "en": "Case-study highlights",
+   "ar": "لمحات من دراسات الحالة"
   },
   "clients": {
    "en": "Selected clients",
@@ -108,8 +108,8 @@
   },
   "gallery": {
    "title": {
-    "en": "From the ad accounts",
-    "ar": "من حسابات الإعلانات"
+    "en": "Case studies from the ad accounts",
+    "ar": "دراسات حالة من حسابات الإعلانات"
    },
    "note": {
     "en": "Real ad-manager and analytics screenshots from past campaigns, shown as captured. They illustrate how I report; they are not claims about any single client.",
@@ -135,8 +135,8 @@
    ]
   },
   "conceptsTitle": {
-   "en": "Strategy concepts",
-   "ar": "تصورات استراتيجية"
+   "en": "Strategy case studies",
+   "ar": "دراسات حالة استراتيجية"
   },
   "conceptsNote": {
    "en": "Written from how I would structure the project. They have no performance report behind them, so no results are shown.",
@@ -159,8 +159,8 @@
    "ar": "المصدر"
   },
   "snapshotsTitle": {
-   "en": "Results from monthly reports",
-   "ar": "نتائج من التقارير الشهرية"
+   "en": "Case studies from monthly reports",
+   "ar": "دراسات حالة من التقارير الشهرية"
   },
   "snapshotsNote": {
    "en": "Selected figures from reports I wrote for client accounts. Each card shows its period; changes are versus the previous period.",
@@ -188,8 +188,8 @@
     "ar": "المواقع والمشاريع الرقمية"
    },
    "ads": {
-    "en": "Ad screenshots",
-    "ar": "لقطات الإعلانات"
+    "en": "Ad accounts",
+    "ar": "حسابات الإعلانات"
    },
    "clients": {
     "en": "Clients",
@@ -213,8 +213,8 @@
    },
    "ads": {
     "title": {
-     "en": "Ad screenshots",
-     "ar": "لقطات الإعلانات"
+     "en": "Case studies from the ad accounts",
+     "ar": "دراسات حالة من حسابات الإعلانات"
     },
     "description": {
      "en": "Real ads manager and analytics screenshots from past campaigns.",
@@ -289,8 +289,8 @@
    }
   },
   "conceptBanner": {
-   "en": "Strategic concept. No performance report is attached to this project, so no results are shown. It describes how I would structure the work.",
-   "ar": "تصوّر استراتيجي. لا يوجد تقرير أداء مرفق بهذا المشروع، لذلك لا تُعرض نتائج. وهو يوضّح كيف أنظّم العمل."
+   "en": "Case study — strategic approach. No performance report is attached to this project, so no results are shown. It describes how I would structure the work.",
+   "ar": "دراسة حالة — تصوّر استراتيجي. لا يوجد تقرير أداء مرفق بهذا المشروع، لذلك لا تُعرض نتائج. وهي توضّح كيف أنظّم العمل."
   },
   "facts": {
    "client": {
@@ -323,12 +323,12 @@
    "ar": "التوجّه الإبداعي"
   },
   "screens": {
-   "en": "From the reports",
-   "ar": "من التقارير"
+   "en": "Case-study screenshots",
+   "ar": "لقطات من دراسة الحالة"
   },
   "reportsTitle": {
-   "en": "Screenshots from client reports",
-   "ar": "لقطات من تقارير العملاء"
+   "en": "Case studies from client reports",
+   "ar": "دراسات حالة من تقارير العملاء"
   },
   "reportsNote": {
    "en": "Real screenshots from the monthly reports, with the period shown.",
