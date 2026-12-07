@@ -129,10 +129,9 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   const isCur = (...ks) => ks.some((k) => key === k || key.startsWith(k + '/'));
   const A = (href, label, cur) => `<a href="${href}"${cur ? ' aria-current="page"' : ''}>${esc(T(label, l))}</a>`;
   const dd = (label, items, active) => `<div class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true"${active ? ' data-active="1"' : ''}>${esc(T(label, l))}</button><div class="dd-menu">${items.join('')}</div></div>`;
-  const workSub = ['work/websites', 'work/ads', 'work/clients', 'work/references'];
   const nav = [
     dd(site.nav.services, [A(url(l, 'services'), site.nav.servicesAll, key === 'services'), A(url(l, 'consulting'), site.nav.consulting, key === 'consulting'), A(url(l, 'marketing-management'), site.nav.management, key === 'marketing-management')], isCur('services', 'consulting', 'marketing-management')),
-    dd(site.nav.work, [A(url(l, 'work'), site.work.sub.cases, key === 'work' || (key.startsWith('work/') && !workSub.includes(key))), A(url(l, 'work', 'websites'), site.nav.websites, key === 'work/websites'), A(url(l, 'work', 'ads'), site.work.sub.ads, key === 'work/ads'), A(url(l, 'work', 'clients'), site.work.sub.clients, key === 'work/clients')], key.startsWith('work')),
+    dd(site.nav.work, [A(url(l, 'work'), site.work.sub.cases, key === 'work' || key.startsWith('work/')), A(url(l, 'work') + '#ads', site.work.sub.ads, false), A(url(l, 'work') + '#websites', site.nav.websites, false), A(url(l, 'work') + '#clients', site.work.sub.clients, false)], key.startsWith('work')),
     A(url(l, 'about'), site.nav.about, key === 'about'),
     A(url(l, 'insights'), site.nav.insights, isCur('insights')),
     ...(resources.length ? [A(url(l, 'resources'), site.nav.resources, isCur('resources'))] : []),
@@ -262,8 +261,6 @@ const logoMarquee = (l, list) => {
 const PAL = ['#E9C34E', '#C8BBA5', '#E4D2A1', '#F3DFA9'];
 const siteIcon = (w, i) => `<span class="sico" style="background:${PAL[i % PAL.length]}" aria-hidden="true">${esc(T(w.name, 'en').trim().charAt(0))}</span>`;
 const siteMark = (w, i) => (w.logo ? `<img src="${w.logo}" width="40" height="40" loading="lazy" alt="">` : siteIcon(w, i));
-const sitesIcons = (l, list) => `<div class="sites">${list.map((w, i) => `<a class="site-chip" href="${esc(w.url)}" target="_blank" rel="noopener">${siteMark(w, i)}<span><b>${esc(T(w.name, l))}</b><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></span></a>`).join('')}</div>`;
-const subnav = (l, active) => `<nav class="subnav" aria-label="${esc(T(site.nav.work, l))}">${[['', 'cases'], ['websites', 'websites'], ['ads', 'ads'], ['clients', 'clients']].concat(refs.length ? [['references', 'references']] : []).map(([p, k]) => `<a href="${p ? url(l, 'work', p) : url(l, 'work')}"${k === active ? ' aria-current="page"' : ''}>${esc(T(site.work.sub[k], l))}</a>`).join('')}</nav>`;
 const brandN = Math.floor(clients.length / 10) * 10;
 // Case number in display order — Nahid-style "Case 01".
 const caseOrder = cases;
@@ -348,7 +345,7 @@ for (const l of LANGS) {
   </div>
 </section>
 <section class="sec" style="padding:0 0 3rem"><div class="wrap"><ul class="stats">${H.stats.map((s) => `<li><span class="st-ico">${ico.statIcons[s.icon] || ''}</span><span><b>${countBig(fillT(T(s.big, l)))}</b><small>${esc(fillT(T(s.small, l)))}</small></span></li>`).join('')}</ul></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients)}<p style="margin-top:1rem;text-align:center"><a class="btn ghost" href="${url(l, 'work', 'clients')}">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients)}<p style="margin-top:1rem;text-align:center"><a class="btn ghost" href="${url(l, 'work')}#clients">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
 <section class="sec alt"><div class="wrap">
   <h2 class="sec-title">${esc(T(H.pillarsTitle, l))}</h2>
   <p class="lead" style="margin-top:.6rem">${esc(T(H.offerLead, l))}</p>
@@ -429,19 +426,23 @@ ${ctaBand(l)}`;
     const W = site.work;
     const hl = clients.filter((c) => c.tier === 'highlight');
     const groups = site.clientGroups.map((g) => `<h3 class="grp">${esc(T(g.t, l))}</h3>${logoGrid(l, clients.filter((c) => c.group === g.id))}`).join('');
-    const gal = ads.filter((a) => !a.group).map((a) => `<a href="${a.image}" target="_blank" rel="noopener"><img src="${a.image}" width="1366" height="768" loading="lazy" alt="${esc(T(a.alt, l))}"></a>`).join('');
+    const shotFig = (a) => `<figure style="margin:0"><a href="${a.image}" target="_blank" rel="noopener"><img src="${a.image}" width="1200" height="700" loading="lazy" alt="${esc(T(a.alt, l))}"></a><figcaption class="cap">${esc(T(a.caption, l))}</figcaption></figure>`;
+    const siteRows = `<div class="grid2">${websites.map((w, i) => `<a class="site-row" href="${esc(w.url)}" target="_blank" rel="noopener">${w.logo ? `<img src="${w.logo}" width="56" height="56" loading="lazy" alt="">` : `<span class="sico big" style="background:${PAL[i % PAL.length]}" aria-hidden="true">${esc(T(w.name, 'en').trim().charAt(0))}</span>`}<div><h3>${esc(T(w.name, l))}</h3><p>${esc(T(w.desc, l))}</p><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></div></a>`).join('')}</div>`;
     const body = `${pageHead(T(W.title, l), T(W.lead, l))}
-<div class="wrap">${subnav(l, 'cases')}</div>
-<section class="sec" style="padding-top:0"><div class="wrap">
+<section class="sec" id="cases" style="padding-top:0"><div class="wrap">
   <h2 class="sec-title">${esc(T(W.featured, l))}</h2><div style="height:1rem"></div>${caseCards(l)}
 </div></section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.snapshotsTitle, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(W.snapshotsNote, l))}</p>
-  <div class="grid2" style="margin-top:1.2rem">${snapshots.map((s) => { const c = client(s.client); return `<div class="tile snap"><div class="snap-head">${c.logo ? `<img src="${c.logo}" width="44" height="44" loading="lazy" alt="">` : ''}<div><h3>${esc(nm(c, l))}</h3><small>${esc(s.platform)} · ${esc(T(s.period, l))}</small></div></div><div class="kpis">${s.metrics.map((m) => `<div><b>${esc(m.v)}</b><span>${esc(T(m.l, l))}</span>${m.c ? `<em>${esc(m.c)}</em>` : ''}</div>`).join('')}</div><p>${esc(T(s.note, l))}</p>${(s.shots || []).length ? `<div class="snap-shots">${s.shots.map((x) => `<a href="${x.src}" target="_blank" rel="noopener" title="${esc(T(W.shotsOpen, l))}"><img src="${x.src}" loading="lazy" alt="${esc(T(x.alt, l))}"></a>`).join('')}</div>` : ''}</div>`; }).join('')}</div></div></section>
-<section class="sec"><div class="wrap"><div class="row-head"><h2 class="sec-title">${esc(T(W.sitesTitle, l))}</h2><a class="btn ghost" href="${url(l, 'work', 'websites')}">${esc(T(W.viewAll, l))} ${ico.arrow}</a></div>${sitesIcons(l, websites)}</div></section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.highlights, l))}</h2>
-  <div class="grid3" style="margin-top:1.2rem">${hl.map((c) => `<div class="tile hl">${c.logo ? `<img class="hl-logo" src="${c.logo}" width="64" height="64" loading="lazy" alt="">` : ''}<span class="chip">${esc(T(c.industry, l))}</span><h3>${esc(nm(c, l))}</h3><p><b>${esc(T(W.role, l))}:</b> ${esc(publicRole(c, l))}${c.markets.length ? ' · ' + esc(markets(c, l)) : ''}</p>${c.services.length ? `<div class="tags" style="margin-top:.6rem">${c.services.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div>`).join('')}</div></div></section>
-<section class="sec"><div class="wrap"><h2 class="sec-title">${esc(T(W.clients, l))}</h2>${groups}</div></section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.gallery.title, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(W.gallery.note, l))}</p><div class="gallery">${gal}</div><p style="margin-top:1.2rem"><a class="btn ghost" href="${url(l, 'work', 'ads')}">${esc(T(W.viewAll, l))} ${ico.arrow}</a></p></div></section>`;
+<section class="sec alt" id="ads"><div class="wrap"><h2 class="sec-title">${esc(T(W.gallery.title, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(W.gallery.note, l))}</p>
+  <div class="gallery">${ads.filter((a) => !a.group).map(shotFig).join('')}</div>
+  <h3 class="grp">${esc(T(W.snapshotsTitle, l))}</h3><p class="lead" style="margin-top:.6rem">${esc(T(W.snapshotsNote, l))}</p>
+  <div class="grid2" style="margin-top:1.2rem">${snapshots.map((s) => { const c = client(s.client); return `<div class="tile snap"><div class="snap-head">${c.logo ? `<img src="${c.logo}" width="44" height="44" loading="lazy" alt="">` : ''}<div><h3>${esc(nm(c, l))}</h3><small>${esc(s.platform)} · ${esc(T(s.period, l))}</small></div></div><div class="kpis">${s.metrics.map((m) => `<div><b>${esc(m.v)}</b><span>${esc(T(m.l, l))}</span>${m.c ? `<em>${esc(m.c)}</em>` : ''}</div>`).join('')}</div><p>${esc(T(s.note, l))}</p>${(s.shots || []).length ? `<div class="snap-shots">${s.shots.map((x) => `<a href="${x.src}" target="_blank" rel="noopener" title="${esc(T(W.shotsOpen, l))}"><img src="${x.src}" loading="lazy" alt="${esc(T(x.alt, l))}"></a>`).join('')}</div>` : ''}</div>`; }).join('')}</div>
+  <h3 class="grp">${esc(T(W.reportsTitle, l))}</h3><p class="lead" style="margin-top:.6rem">${esc(T(W.reportsNote, l))}</p>
+  <div class="gallery">${ads.filter((a) => a.group === 'reports').map(shotFig).join('')}</div></div></section>
+<section class="sec" id="websites"><div class="wrap"><h2 class="sec-title">${esc(T(W.sitesTitle, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(W.sitesNote, l))}</p><div style="height:1rem"></div>${siteRows}</div></section>
+<section class="sec alt" id="clients"><div class="wrap"><h2 class="sec-title">${esc(T(W.clients, l))}</h2>
+  <h3 class="grp">${esc(T(W.highlights, l))}</h3>
+  <div class="grid3" style="margin-top:1.2rem">${hl.map((c) => `<div class="tile hl">${c.logo ? `<img class="hl-logo" src="${c.logo}" width="64" height="64" loading="lazy" alt="">` : ''}<span class="chip">${esc(T(c.industry, l))}</span><h3>${esc(nm(c, l))}</h3><p><b>${esc(T(W.role, l))}:</b> ${esc(publicRole(c, l))}${c.markets.length ? ' · ' + esc(markets(c, l)) : ''}</p>${c.services.length ? `<div class="tags" style="margin-top:.6rem">${c.services.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div>`).join('')}</div>
+  ${groups}</div></section>`;
     add(l, 'work', url(l, 'work'), layout(l, 'work', {
       title: `${T(W.title, l)} | ${T(site.name, l)}`, desc: T(W.description, l), body, altPath: alt('work'),
       ld: [breadcrumb(l, [[T(W.title, l), url(l, 'work')]])],
@@ -531,25 +532,6 @@ ${ctaBand(l)}`;
       add(l, `resources/${r.slug}`, url(l, 'resources', r.slug), layout(l, `resources/${r.slug}`, { title: `${T(r.title, l)} | ${T(site.name, l)}`, desc: T(r.summary, l), body, altPath: alt('resources', r.slug), ogType: 'article',
         ld: [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: T(r.title, l), description: T(r.summary, l), inLanguage: l, isAccessibleForFree: true, author: { '@type': 'Person', name: 'Karma Shawky' } }, breadcrumb(l, [[T(Rs.title, l), url(l, 'resources')], [T(r.title, l), url(l, 'resources', r.slug)]])] }));
     }
-  }
-
-  // WORK SUB-PAGES: websites, ads, clients, references
-  {
-    const P = site.work.pages;
-    const mk = (key, active, body, ldx) => add(l, `work/${key}`, url(l, 'work', key), layout(l, `work/${key}`, {
-      title: `${T(P[key].title, l)} | ${T(site.name, l)}`, desc: T(P[key].description, l), body, altPath: alt('work', key),
-      ld: [breadcrumb(l, [[T(site.work.title, l), url(l, 'work')], [T(P[key].title, l), url(l, 'work', key)]]), ...(ldx || [])],
-    }));
-    mk('websites', 'websites', `${pageHead(T(P.websites.title, l), T(site.work.sitesNote, l))}<div class="wrap">${subnav(l, 'websites')}</div>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="grid2">${websites.map((w, i) => `<a class="site-row" href="${esc(w.url)}" target="_blank" rel="noopener">${w.logo ? `<img src="${w.logo}" width="56" height="56" loading="lazy" alt="">` : `<span class="sico big" style="background:${PAL[i % PAL.length]}" aria-hidden="true">${esc(T(w.name, 'en').trim().charAt(0))}</span>`}<div><h3>${esc(T(w.name, l))}</h3><p>${esc(T(w.desc, l))}</p><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></div></a>`).join('')}</div></div></section>`);
-    const shotFig = (a) => `<figure style="margin:0"><a href="${a.image}" target="_blank" rel="noopener"><img src="${a.image}" width="1200" height="700" loading="lazy" alt="${esc(T(a.alt, l))}"></a><figcaption class="cap">${esc(T(a.caption, l))}</figcaption></figure>`;
-    mk('ads', 'ads', `${pageHead(T(P.ads.title, l), T(site.work.gallery.note, l))}<div class="wrap">${subnav(l, 'ads')}</div>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="gallery">${ads.filter((a) => !a.group).map(shotFig).join('')}</div></div></section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(site.work.reportsTitle, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(site.work.reportsNote, l))}</p><div class="gallery">${ads.filter((a) => a.group === 'reports').map(shotFig).join('')}</div></div></section>`);
-    mk('clients', 'clients', `${pageHead(T(P.clients.title, l), '')}<div class="wrap">${subnav(l, 'clients')}</div>
-<section class="sec" style="padding-top:0"><div class="wrap">${site.clientGroups.map((g) => `<h3 class="grp">${esc(T(g.t, l))}</h3>${logoGrid(l, clients.filter((c) => c.group === g.id))}`).join('')}</div></section>`);
-    if (refs.length) mk('references', 'references', `${pageHead(T(P.references.title, l), '')}<div class="wrap">${subnav(l, 'references')}</div>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="grid2">${refs.map((r) => { const c = r.clientId ? client(r.clientId) : null; return `<figure class="tile quote" style="margin:0"><blockquote>${esc(T(r.quote, l))}</blockquote><figcaption><b>${esc(r.name)}</b><br>${esc(T(r.role, l))}${c && c.logo ? `<img src="${c.logo}" width="40" height="40" loading="lazy" alt="${esc(nm(c, l))}" class="hl-logo">` : ''}<small>${esc(T(r.source, l))}</small></figcaption></figure>`; }).join('')}</div></div></section>`);
   }
 
   // GENERIC CONTENT: SEO pages, offers, courses (content/pages/*.json)
@@ -701,6 +683,16 @@ for (const p of pages) {
   const dir = path.join(DIST, p.path);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), p.html);
+}
+
+// retired work sub-pages redirect to the matching section of the unified /work/ page
+for (const l of LANGS) {
+  for (const [k, anchor] of [['websites', '#websites'], ['ads', '#ads'], ['clients', '#clients']]) {
+    const dir = path.join(DIST, l, 'work', k);
+    fs.mkdirSync(dir, { recursive: true });
+    const target = `${url(l, 'work')}${anchor}`;
+    fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(T(site.work.title, l))} | ${esc(T(site.name, l))}</title><link rel="canonical" href="${BASE}${url(l, 'work')}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${target}"></head><body><p><a href="${target}">${esc(T(site.work.title, l))}</a></p></body></html>`);
+  }
 }
 
 // root: language redirect (default language from site.json; Arabic browsers go to /ar/)
