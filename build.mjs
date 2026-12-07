@@ -196,7 +196,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=8">
+<link rel="stylesheet" href="/assets/css/style.css?v=9">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -265,8 +265,8 @@ const siteMark = (w, i) => (w.logo ? `<img src="${w.logo}" width="40" height="40
 const sitesIcons = (l, list) => `<div class="sites">${list.map((w, i) => `<a class="site-chip" href="${esc(w.url)}" target="_blank" rel="noopener">${siteMark(w, i)}<span><b>${esc(T(w.name, l))}</b><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></span></a>`).join('')}</div>`;
 const subnav = (l, active) => `<nav class="subnav" aria-label="${esc(T(site.nav.work, l))}">${[['', 'cases'], ['websites', 'websites'], ['ads', 'ads'], ['clients', 'clients']].concat(refs.length ? [['references', 'references']] : []).map(([p, k]) => `<a href="${p ? url(l, 'work', p) : url(l, 'work')}"${k === active ? ' aria-current="page"' : ''}>${esc(T(site.work.sub[k], l))}</a>`).join('')}</nav>`;
 const brandN = Math.floor(clients.length / 10) * 10;
-// Case number in display order (results first, then concepts) — Nahid-style "Case 01".
-const caseOrder = [...cases.filter((c) => c.kind === 'results'), ...cases.filter((c) => c.kind === 'concept')];
+// Case number in display order — Nahid-style "Case 01".
+const caseOrder = cases;
 const caseNum = (c) => String(caseOrder.indexOf(c) + 1).padStart(2, '0');
 // Nahid-style case card: screenshot on top, field pill + Case NN, big result headline,
 // metric subline, up to 3 metric pills, "Read case study" link. NO logos anywhere.
@@ -433,12 +433,11 @@ ${ctaBand(l)}`;
     const body = `${pageHead(T(W.title, l), T(W.lead, l))}
 <div class="wrap">${subnav(l, 'cases')}</div>
 <section class="sec" style="padding-top:0"><div class="wrap">
-  <h2 class="sec-title">${esc(T(W.featured, l))}</h2><div style="height:1rem"></div>${caseCards(l, 'results')}
+  <h2 class="sec-title">${esc(T(W.featured, l))}</h2><div style="height:1rem"></div>${caseCards(l)}
 </div></section>
 <section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.snapshotsTitle, l))}</h2><p class="lead" style="margin-top:.6rem">${esc(T(W.snapshotsNote, l))}</p>
   <div class="grid2" style="margin-top:1.2rem">${snapshots.map((s) => { const c = client(s.client); return `<div class="tile snap"><div class="snap-head">${c.logo ? `<img src="${c.logo}" width="44" height="44" loading="lazy" alt="">` : ''}<div><h3>${esc(nm(c, l))}</h3><small>${esc(s.platform)} · ${esc(T(s.period, l))}</small></div></div><div class="kpis">${s.metrics.map((m) => `<div><b>${esc(m.v)}</b><span>${esc(T(m.l, l))}</span>${m.c ? `<em>${esc(m.c)}</em>` : ''}</div>`).join('')}</div><p>${esc(T(s.note, l))}</p>${(s.shots || []).length ? `<div class="snap-shots">${s.shots.map((x) => `<a href="${x.src}" target="_blank" rel="noopener" title="${esc(T(W.shotsOpen, l))}"><img src="${x.src}" loading="lazy" alt="${esc(T(x.alt, l))}"></a>`).join('')}</div>` : ''}</div>`; }).join('')}</div></div></section>
 <section class="sec"><div class="wrap"><div class="row-head"><h2 class="sec-title">${esc(T(W.sitesTitle, l))}</h2><a class="btn ghost" href="${url(l, 'work', 'websites')}">${esc(T(W.viewAll, l))} ${ico.arrow}</a></div>${sitesIcons(l, websites)}</div></section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.conceptsTitle, l))}</h2><div class="notice" style="margin-top:1rem">${esc(T(W.conceptsNote, l))}</div>${caseCards(l, 'concept')}</div></section>
 <section class="sec alt"><div class="wrap"><h2 class="sec-title">${esc(T(W.highlights, l))}</h2>
   <div class="grid3" style="margin-top:1.2rem">${hl.map((c) => `<div class="tile hl">${c.logo ? `<img class="hl-logo" src="${c.logo}" width="64" height="64" loading="lazy" alt="">` : ''}<span class="chip">${esc(T(c.industry, l))}</span><h3>${esc(nm(c, l))}</h3><p><b>${esc(T(W.role, l))}:</b> ${esc(publicRole(c, l))}${c.markets.length ? ' · ' + esc(markets(c, l)) : ''}</p>${c.services.length ? `<div class="tags" style="margin-top:.6rem">${c.services.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div>`).join('')}</div></div></section>
 <section class="sec"><div class="wrap"><h2 class="sec-title">${esc(T(W.clients, l))}</h2>${groups}</div></section>
