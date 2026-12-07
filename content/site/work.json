@@ -17,8 +17,8 @@
    "ar": "دراسات حالة موثقة بتقارير"
   },
   "highlights": {
-   "en": "Case-study highlights",
-   "ar": "لمحات من دراسات الحالة"
+   "en": "Client highlights",
+   "ar": "لمحات من العملاء"
   },
   "clients": {
    "en": "Selected clients",
@@ -108,8 +108,8 @@
   },
   "gallery": {
    "title": {
-    "en": "Case studies from the ad accounts",
-    "ar": "دراسات حالة من حسابات الإعلانات"
+    "en": "Screenshots from the ad accounts",
+    "ar": "لقطات من حسابات الإعلانات"
    },
    "note": {
     "en": "Real ad-manager and analytics screenshots from past campaigns, shown as captured. They illustrate how I report; they are not claims about any single client.",
@@ -134,14 +134,6 @@
     }
    ]
   },
-  "conceptsTitle": {
-   "en": "Strategy case studies",
-   "ar": "دراسات حالة استراتيجية"
-  },
-  "conceptsNote": {
-   "en": "Written from how I would structure the project. They have no performance report behind them, so no results are shown.",
-   "ar": "مكتوبة بحسب كيف أنظّم المشروع. لا يوجد خلفها تقرير أداء، لذلك لا تُعرض نتائج."
-  },
   "resultsNotice": {
    "en": "Figures on this page come from the monthly performance reports for the period shown. Percent changes are against the previous period of the same length.",
    "ar": "الأرقام في هذه الصفحة مأخوذة من تقارير الأداء الشهرية للفترة المذكورة. وتُحسب نسب التغيّر مقارنة بالفترة السابقة لها بالمدة نفسها."
@@ -159,8 +151,8 @@
    "ar": "المصدر"
   },
   "snapshotsTitle": {
-   "en": "Case studies from monthly reports",
-   "ar": "دراسات حالة من التقارير الشهرية"
+   "en": "Figures from monthly reports",
+   "ar": "أرقام من التقارير الشهرية"
   },
   "snapshotsNote": {
    "en": "Selected figures from reports I wrote for client accounts. Each card shows its period; changes are versus the previous period.",
@@ -213,8 +205,8 @@
    },
    "ads": {
     "title": {
-     "en": "Case studies from the ad accounts",
-     "ar": "دراسات حالة من حسابات الإعلانات"
+     "en": "Screenshots from the ad accounts",
+     "ar": "لقطات من حسابات الإعلانات"
     },
     "description": {
      "en": "Real ads manager and analytics screenshots from past campaigns.",
@@ -327,8 +319,8 @@
    "ar": "لقطات من دراسة الحالة"
   },
   "reportsTitle": {
-   "en": "Case studies from client reports",
-   "ar": "دراسات حالة من تقارير العملاء"
+   "en": "Client reports",
+   "ar": "تقارير العملاء"
   },
   "reportsNote": {
    "en": "Real screenshots from the monthly reports, with the period shown.",
