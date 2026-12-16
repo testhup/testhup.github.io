@@ -23,7 +23,8 @@
   "notifyEmail": ""
  },
  "analytics": {
-  "ga4": "",
-  "metaPixel": ""
+  "ga4": "G-NFRKNYWD0D",
+  "metaPixel": "",
+    "clarity": "ztzaws0ntr"
  }
 }
