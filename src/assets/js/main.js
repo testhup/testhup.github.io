@@ -20,6 +20,7 @@
       var o = { event: name }; for (var k in params) o[k] = params[k];
       w.dataLayer.push(o);
       if (typeof w.gtag === 'function' && KS.ga4) w.gtag('event', name, params);
+      if (window.clarity) clarity('event', name);
       if (typeof w.fbq === 'function' && KS.px) {
         if (name === 'generate_lead') w.fbq('track', 'Lead', { content_name: params.lead_type || '', content_category: params.service || '' });
         else if (name === 'whatsapp_click') w.fbq('trackCustom', 'WhatsAppClick', { cta: params.cta || '' });
