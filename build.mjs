@@ -140,8 +140,9 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   ].join('');
   const ga = (site.analytics && site.analytics.ga4) || '';
   const px = (site.analytics && site.analytics.metaPixel) || '';
+  const clarity = (site.analytics && site.analytics.clarity) || '';
   const KS = JSON.stringify({
-    lang: l, px, endpoint: site.forms.endpoint || '', sheets: site.forms.sheetsWebhook || '', ga4: ga, thanks: url(l, 'thank-you'),
+    lang: l, px, endpoint: site.forms.endpoint || '', sheets: site.forms.sheetsWebhook || '', ga4: ga, clarity, thanks: url(l, 'thank-you'),
     wa: (site.links.whatsapp || '').replace(/\D/g, ''), booking: site.booking.mode === 'calendar' ? site.booking.bookingUrl : '',
     waText: l === 'ar'
       ? { general: 'مرحباً كارما، أود التواصل معك بخصوص عملي.', consulting: 'مرحباً كارما، أود الاستفسار عن الاستشارات التسويقية.', management: 'مرحباً كارما، أود الاستفسار عن إدارة التسويق الشهرية.', consultation: 'مرحباً كارما، أود حجز استشارة مجانية.', audit: 'مرحباً كارما، أود طلب مراجعة تسويقية.', proposal: 'مرحباً كارما، أود طلب عرض تعاون مخصّص.' }
@@ -154,7 +155,8 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   const gaHead = ga
     ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(ga)}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(ga)}');</script>`
     : `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}</script>`;
-  const consentBar = (ga || px)
+  const clarityHead = clarity ? `<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "` + esc(clarity) + `");</script>` : '';
+const consentBar = (ga || px)
     ? `<div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden><p>${esc(T(site.cookie.text, l))} <a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a></p><div><button type="button" class="btn sm" data-consent="accept">${esc(T(site.cookie.accept, l))}</button> <button type="button" class="btn sm ghost" data-consent="decline">${esc(T(site.cookie.decline, l))}</button></div></div>`
     : '';
   const soc = [['hub', 'All links'], ['linkedin', 'LinkedIn'], ['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]
@@ -200,6 +202,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
+${clarityHead}
 <script>window.KS=${KS}</script>
 ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
 </head>
