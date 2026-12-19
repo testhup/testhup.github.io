@@ -1433,6 +1433,9 @@ content:
       - name: icon
         label: Icon
         type: string
+      - name: href
+        label: Href
+        type: string
       - name: t
         label: T
         type: object
@@ -1599,6 +1602,114 @@ content:
       - name: ar
         label: العربية
         type: text
+    - name: heroTitleA
+      label: Hero Title A
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: heroTitleHand
+      label: Hero Title Handwritten
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: heroLead
+      label: Hero Lead
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: text
+      - name: ar
+        label: العربية
+        type: text
+    - name: heroHand
+      label: Hero Handwritten Note
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: trusted
+      label: Trusted Label
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: trustedBig
+      label: Trusted Big
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: ctaBandHi
+      label: Cta Band Highlight
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: ctaDiscuss
+      label: Cta Discuss
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
+    - name: caseCards
+      label: Case Cards
+      type: object
+      list: true
+      fields:
+      - name: slug
+        label: Slug
+        type: string
+      - name: head
+        label: Head
+        type: object
+        fields:
+        - name: en
+          label: English
+          type: string
+        - name: ar
+          label: العربية
+          type: string
+      - name: text
+        label: Text
+        type: object
+        fields:
+        - name: en
+          label: English
+          type: text
+        - name: ar
+          label: العربية
+          type: text
 - name: site_about
   label: 👤 About page text
   type: file
@@ -3983,6 +4094,16 @@ content:
     label: Nav
     type: object
     fields:
+    - name: home
+      label: Home
+      type: object
+      fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: العربية
+        type: string
     - name: about
       label: About
       type: object
