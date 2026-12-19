@@ -173,7 +173,7 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
 const consentBar = (ga || px)
     ? `<div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden><p>${esc(T(site.cookie.text, l))} <a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a></p><div><button type="button" class="btn sm" data-consent="accept">${esc(T(site.cookie.accept, l))}</button> <button type="button" class="btn sm ghost" data-consent="decline">${esc(T(site.cookie.decline, l))}</button></div></div>`
     : '';
-  const soc = [['hub', 'All links'], ['linkedin', 'LinkedIn'], ['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]
+  const soc = [['linkedin', 'LinkedIn'], ['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]
     .filter(([k]) => site.links[k])
     .map(([k, n]) => `<a href="${esc(site.links[k])}" rel="noopener" target="_blank">${n}</a>`)
     .join('') +
@@ -183,7 +183,7 @@ const consentBar = (ga || px)
   const fl = (k, lab) => `<a href="${url(l, k)}">${esc(T(lab, l))}</a>`;
   const footNav = [fl('about', site.nav.about), fl('work', site.nav.work), fl('services', site.nav.services), fl('insights', site.nav.insights), fl('contact', site.nav.contact)].join('') + (resources.length ? fl('resources', site.nav.resources) : '') + `<a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a>`;
   const sIc = (href, key, lab, ext = true) => href ? `<a class="soc" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} aria-label="${lab}">${key === 'wa' ? WA_SVG.replace('width="40" height="40"', 'width="22" height="22"') : ico.social[key]}</a>` : '';
-  const socIcons = sIc(site.links.linkedin, 'linkedin', 'LinkedIn') + sIc(site.links.facebook, 'facebook', 'Facebook') + sIc(site.links.instagram, 'instagram', 'Instagram') + sIc(site.links.youtube, 'youtube', 'YouTube') + sIc(site.links.hub, 'link', 'All links') + sIc(site.links.whatsapp ? `https://wa.me/${site.links.whatsapp.replace(/\D/g, '')}` : '', 'wa', 'WhatsApp') + sIc(site.links.email ? `mailto:${site.links.email}` : '', 'mail', 'Email', false);
+  const socIcons = sIc(site.links.linkedin, 'linkedin', 'LinkedIn') + sIc(site.links.facebook, 'facebook', 'Facebook') + sIc(site.links.instagram, 'instagram', 'Instagram') + sIc(site.links.youtube, 'youtube', 'YouTube') + sIc(site.links.whatsapp ? `https://wa.me/${site.links.whatsapp.replace(/\D/g, '')}` : '', 'wa', 'WhatsApp') + sIc(site.links.email ? `mailto:${site.links.email}` : '', 'mail', 'Email', false);
   const privacyLink = `<a href="${url(l, 'privacy')}">${esc(T(site.footer.privacy, l))}</a>`;
   const colLinks = Object.entries(site.collections).filter(([t]) => extra.some((p) => p.type === t)).map(([t, c]) => `<a href="${url(l, c.folder)}">${esc(T(c.title, l))}</a>`).join('') + resLink + privacyLink;
   return `<!doctype html>
@@ -609,7 +609,6 @@ ${ctaBand(l)}`;
     const direct = [
       L.whatsapp && `<a href="tel:+${esc(L.whatsapp.replace(/\D/g, ''))}" dir="ltr" data-contact="phone">+20 128 203 0002</a>`,
       L.email && `<a href="mailto:${esc(L.email)}" data-contact="email">${esc(L.email)}</a>`,
-      L.hub && `<a href="${esc(L.hub)}" rel="noopener" target="_blank">${l === 'ar' ? 'كل روابطي' : 'All my links'}</a>`,
     ].filter(Boolean).join(' · ');
     const body = `${pageHead(T(C.title, l), T(C.lead, l))}
 <section class="sec" style="padding-top:0"><div class="wrap two">

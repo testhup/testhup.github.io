@@ -48,9 +48,6 @@ content:
     - name: formAction
       label: Form Action
       type: string
-    - name: hub
-      label: Hub
-      type: string
   - name: booking
     label: Booking
     type: object
