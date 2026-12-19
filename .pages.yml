@@ -2231,26 +2231,6 @@ content:
           label: العربية
           type: string
         list: true
-    - name: conceptsTitle
-      label: Concepts Title
-      type: object
-      fields:
-      - name: en
-        label: English
-        type: string
-      - name: ar
-        label: العربية
-        type: string
-    - name: conceptsNote
-      label: Concepts Note
-      type: object
-      fields:
-      - name: en
-        label: English
-        type: text
-      - name: ar
-        label: العربية
-        type: text
     - name: resultsNotice
       label: Results Notice
       type: object
