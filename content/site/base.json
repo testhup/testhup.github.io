@@ -9,6 +9,10 @@
  },
  "since": 2018,
  "nav": {
+  "home": {
+   "en": "Home",
+   "ar": "الرئيسية"
+  },
   "about": {
    "en": "About",
    "ar": "من أنا"
@@ -46,8 +50,8 @@
    "ar": "المواقع والمشاريع الرقمية"
   },
   "cta": {
-   "en": "Book a free consultation",
-   "ar": "احجز استشارة مجانية"
+   "en": "Request a Strategy Call",
+   "ar": "اطلب مكالمة استراتيجية"
   },
   "clients": {
    "en": "Clients",

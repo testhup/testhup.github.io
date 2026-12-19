@@ -1,12 +1,12 @@
 {
  "home": {
   "title": {
-   "en": "Karma Shawky | Social Media Specialist & Digital Marketing Consultant",
-   "ar": "كارما شوقي | أخصائية سوشيال ميديا وتسويق رقمي"
+   "en": "Karma Shawky | Growth & Digital Marketing Consultant",
+   "ar": "كارما شوقي | مستشارة نمو وتسويق رقمي"
   },
   "description": {
-   "en": "I run your social media and ads — and bring you real customers. For clinics, restaurants, real estate, and businesses in Egypt and the Gulf.",
-   "ar": "أدير السوشيال ميديا والإعلانات لعملك، وأجذب لك عملاء حقيقيين. للعيادات والمطاعم والعقارات والشركات في مصر والخليج."
+   "en": "I help businesses build smarter marketing systems, generate qualified leads, and turn marketing investment into measurable business outcomes.",
+   "ar": "أساعد الشركات على بناء أنظمة تسويق أذكى، وتوليد عملاء محتملين مؤهلين، وتحويل الاستثمار التسويقي إلى نتائج أعمال قابلة للقياس."
   },
   "hello": {
    "en": "Hi, I'm Karma!",
@@ -119,16 +119,16 @@
    "ar": "عبر كل الحملات"
   },
   "aboutTitle": {
-   "en": "About me",
-   "ar": "تعرّف عليّ"
+   "en": "About Karma",
+   "ar": "عن كارما"
   },
   "aboutText": {
-   "en": "I'm Karma Shawky, a social media specialist and digital marketing consultant. I have worked with businesses in Egypt and the Gulf since 2018, and I start from the result you want — not from the ads alone.",
-   "ar": "أنا كارما شوقي، أخصائية سوشيال ميديا وتسويق رقمي. أعمل مع أعمال في مصر والخليج منذ 2018، وأبدأ من النتيجة التي تريدها، لا من الإعلانات وحدها."
+   "en": "I'm Karma Shawky, a Growth & Digital Marketing Consultant. Since 2018, I've helped businesses in Egypt and the GCC grow through smart marketing strategies, performance campaigns, and effective marketing systems.",
+   "ar": "أنا كارما شوقي، مستشارة نمو وتسويق رقمي. منذ 2018 وأنا أساعد الشركات في مصر والخليج على النمو من خلال استراتيجيات تسويق ذكية وحملات أداء وأنظمة تسويق فعّالة."
   },
   "aboutCta": {
-   "en": "More about me",
-   "ar": "المزيد عني"
+   "en": "Learn more about my journey",
+   "ar": "تعرّف على رحلتي أكثر"
   },
   "bubble": {
    "en": "Profit first.",
@@ -181,12 +181,12 @@
    }
   ],
   "ctaBandTitle": {
-   "en": "Let’s turn your marketing into results you can actually see",
-   "ar": "لنحوّل تسويقك إلى نتائج واضحة تراها بنفسك"
+   "en": "Let's turn your marketing into measurable growth.",
+   "ar": "لنحوّل تسويقك إلى نموّ قابل للقياس."
   },
   "ctaBandSub": {
-   "en": "Start with a simple conversation about your business. I’ll tell you what I would do, what is worth spending on, and what is not.",
-   "ar": "ابدأ بحديث بسيط عن عملك. أخبرك بما سأفعله، وما يستحق أن تنفق عليه، وما لا يستحق."
+   "en": "Tell me about your business, your current challenges, and where you want to go.",
+   "ar": "حدّثني عن عملك وتحدياتك الحالية، وإلى أين تريد أن تصل."
   },
   "ctaBandBtn": {
    "en": "Book a consultation",
@@ -431,8 +431,8 @@
    }
   ],
   "pillarsTitle": {
-   "en": "What I do for you",
-   "ar": "ماذا أقدم لك"
+   "en": "My Services",
+   "ar": "خدماتي"
   },
   "approachTitle": {
    "en": "How we work together",
@@ -489,8 +489,8 @@
    "ar": "أضع لك خطة تسويق واضحة، وأساعدك على تنفيذها خطوة بخطوة، ونتابع النتائج معاً."
   },
   "heroCtaPrimary": {
-   "en": "Book a free consultation",
-   "ar": "احجز استشارة مجانية"
+   "en": "Request a Strategy Call",
+   "ar": "اطلب مكالمة استراتيجية"
   },
   "heroCtaSecondary": {
    "en": "See the real results",
@@ -521,47 +521,36 @@
   ],
   "stats": [
    {
-    "icon": "smile",
+    "icon": "chart",
     "big": {
-     "en": "Since 2018",
-     "ar": "منذ 2018"
+     "en": "$1M+",
+     "ar": "$1M+"
     },
     "small": {
-     "en": "In marketing",
-     "ar": "في التسويق"
+     "en": "Ad spend managed",
+     "ar": "إنفاق إعلاني مُدار"
     }
    },
    {
-    "icon": "rocket",
+    "icon": "target",
+    "big": {
+     "en": "61%",
+     "ar": "61%"
+    },
+    "small": {
+     "en": "Lower cost per lead (in a case study)",
+     "ar": "تكلفة أقل للعميل المحتمل (في دراسة حالة)"
+    }
+   },
+   {
+    "icon": "globe",
     "big": {
      "en": "12 markets",
      "ar": "12 سوقاً"
     },
     "small": {
-     "en": "Egypt · UAE · Saudi Arabia · Jordan · Qatar · USA · Canada · UK · Australia · New Zealand · India · Bangladesh",
-     "ar": "مصر · الإمارات · السعودية · الأردن · قطر · أمريكا · كندا · بريطانيا · أستراليا · نيوزيلندا · الهند · بنغلاديش"
-    }
-   },
-   {
-    "icon": "chart",
-    "big": {
-     "en": "{brands}+ brands",
-     "ar": "+{brands} علامة"
-    },
-    "small": {
-     "en": "In my portfolio",
-     "ar": "في أعمالي"
-    }
-   },
-   {
-    "icon": "monitor",
-    "big": {
-     "en": "{sites} websites",
-     "ar": "{sites} مواقع"
-    },
-    "small": {
-     "en": "Planned and built",
-     "ar": "خططت لها ونفذتها"
+     "en": "Egypt, the Gulf & beyond",
+     "ar": "مصر والخليج وأبعد"
     }
    }
   ],
@@ -570,8 +559,8 @@
    "ar": "خبرة في التسويق منذ 2018، والاستشارة الأولى مجانية."
   },
   "casesTitle": {
-   "en": "Real results",
-   "ar": "نتائج حقيقية"
+   "en": "Case Studies",
+   "ar": "دراسات الحالة"
   },
   "casesLead": {
    "en": "Every number here comes from a real monthly report.",
@@ -609,69 +598,75 @@
   },
   "offer": [
    {
-    "icon": "📱",
+    "icon": "strategy",
+    "href": "consulting",
     "t": {
-     "en": "Social media management",
+     "en": "Growth & Marketing Strategy",
+     "ar": "استراتيجية النمو والتسويق"
+    },
+    "d": {
+     "en": "Build a clear strategy for sustainable growth.",
+     "ar": "ابنِ استراتيجية واضحة لنمو مستدام."
+    }
+   },
+   {
+    "icon": "social",
+    "href": "services",
+    "t": {
+     "en": "Social Media Management",
      "ar": "إدارة السوشيال ميديا"
     },
     "d": {
-     "en": "Content, designs, Reels, and regular posting for your Instagram, Facebook, and TikTok.",
-     "ar": "محتوى وتصاميم وريلز ونشر منتظم لحساباتك على إنستجرام وفيسبوك وتيك توك."
+     "en": "Content, Reels and regular posting that keep your brand present.",
+     "ar": "محتوى وريلز ونشر منتظم يُبقي علامتك حاضرة."
     }
    },
    {
-    "icon": "🎯",
+    "icon": "target",
+    "href": "services",
     "t": {
-     "en": "Ads and lead generation",
-     "ar": "الإعلانات وتوليد العملاء"
+     "en": "Performance Marketing & Lead Generation",
+     "ar": "التسويق بالأداء وتوليد العملاء"
     },
     "d": {
-     "en": "Meta and Google Ads that bring real enquiries and bookings — not just likes.",
-     "ar": "إعلانات ميتا وجوجل تجلب استفسارات وحجوزات حقيقية، لا إعجابات فقط."
+     "en": "Meta and Google Ads that bring real enquiries — not just likes.",
+     "ar": "إعلانات ميتا وجوجل تجلب استفسارات حقيقية، لا إعجابات فقط."
     }
    },
    {
-    "icon": "🌐",
+    "icon": "audit",
+    "href": "audit",
     "t": {
-     "en": "Website design",
-     "ar": "تصميم المواقع"
+     "en": "Marketing Audit & Consulting",
+     "ar": "مراجعة واستشارات تسويقية"
     },
     "d": {
-     "en": "I design a clear, fast website that shows your business and turns visitors into customers.",
-     "ar": "أصمم موقعاً واضحاً وسريعاً يعرض عملك ويحوّل الزائر إلى عميل."
+     "en": "Find the gaps. Unlock growth opportunities.",
+     "ar": "اكتشف الثغرات وافتح فرص النمو."
     }
    },
    {
-    "icon": "🔍",
+    "icon": "manage",
+    "href": "marketing-management",
     "t": {
-     "en": "Whole-business audit",
-     "ar": "مراجعة شاملة لعملك"
+     "en": "Marketing Management",
+     "ar": "إدارة التسويق"
     },
     "d": {
-     "en": "I review your whole business — marketing, website, and how you sell — and tell you what to fix first.",
-     "ar": "أراجع عملك كله: التسويق والموقع وطريقة البيع، وأقول لك ما الذي يحتاج إلى إصلاح أولاً."
+     "en": "Monthly leadership of your marketing, team and reporting.",
+     "ar": "قيادة شهرية لتسويقك وفريقك وتقاريرك."
     }
    },
    {
-    "icon": "📊",
+    "icon": "web",
+    "href": "work#websites",
     "t": {
-     "en": "Strategy and analytics",
-     "ar": "الاستراتيجية والتحليل"
+     "en": "Digital Projects & Websites",
+     "ar": "المشاريع الرقمية والمواقع"
     },
     "d": {
-     "en": "Marketing plans, landing pages, and monthly reports — and we improve the results every month.",
-     "ar": "خطط تسويق وصفحات هبوط وتقارير شهرية، ونحسّن النتائج كل شهر."
-    }
-   },
-   {
-    "icon": "💬",
-    "t": {
-     "en": "Consulting and monthly management",
-     "ar": "الاستشارات والإدارة الشهرية"
-    },
-    "d": {
-     "en": "Independent advice and monthly management of your marketing, coordinating your team, agencies, and freelancers.",
-     "ar": "استشارة مستقلة وإدارة شهرية لتسويقك، وأنسّق الفريق والوكالات والمستقلين."
+     "en": "Clear, fast websites that turn visitors into customers.",
+     "ar": "مواقع واضحة وسريعة تحوّل الزائر إلى عميل."
     }
    }
   ],
@@ -884,6 +879,73 @@
   "finalSub": {
    "en": "Your first consultation is free. We talk about your business, and I tell you what I would do and what is worth spending on.",
    "ar": "الاستشارة الأولى مجانية. نتحدث عن عملك، وأخبرك بما سأفعله وما الذي يستحق أن تنفق عليه."
-  }
+  },
+  "heroTitleA": {
+   "en": "Marketing should drive business growth.",
+   "ar": "التسويق يجب أن يقود نموّ عملك."
+  },
+  "heroTitleHand": {
+   "en": "Not just activity.",
+   "ar": "لا مجرد نشاط."
+  },
+  "heroLead": {
+   "en": "I help businesses build smarter marketing systems, generate qualified leads, and turn marketing investment into measurable business outcomes.",
+   "ar": "أساعد الشركات على بناء أنظمة تسويق أذكى، وتوليد عملاء محتملين مؤهلين، وتحويل الاستثمار التسويقي إلى نتائج أعمال قابلة للقياس."
+  },
+  "heroHand": {
+   "en": "Let's grow together",
+   "ar": "لننمو معاً"
+  },
+  "trusted": {
+   "en": "Trusted by",
+   "ar": "يثق بي"
+  },
+  "trustedBig": {
+   "en": "{n}+ Brands",
+   "ar": "+{n} علامة"
+  },
+  "ctaBandHi": {
+   "en": "turn",
+   "ar": "نحوّل"
+  },
+  "ctaDiscuss": {
+   "en": "Discuss Your Project",
+   "ar": "ناقش مشروعك"
+  },
+  "caseCards": [
+   {
+    "slug": "veralex",
+    "head": {
+     "en": "Veralex — From 0 to 109 qualified leads & 41,000 SAR in sales",
+     "ar": "فيرالكس — من صفر إلى 109 عميل محتمل و41,000 ريال مبيعات"
+    },
+    "text": {
+     "en": "A performance campaign for a Saudi company-formation service, tracked from spend to confirmed sales.",
+     "ar": "حملة أداء لخدمة تأسيس شركات في السعودية، مُتابعة من الإنفاق حتى المبيعات المؤكدة."
+    }
+   },
+   {
+    "slug": "daro",
+    "head": {
+     "en": "Daro — 61% lower cost per lead",
+     "ar": "دارو — خفض تكلفة العميل المحتمل بنسبة 61%"
+    },
+    "text": {
+     "en": "Testing three creative angles cut the cost per lead from EGP 216.85 to 84.03.",
+     "ar": "اختبار ثلاث زوايا إبداعية خفّض تكلفة العميل من 216.85 إلى 84.03 جنيه."
+    }
+   },
+   {
+    "slug": "december-800k",
+    "head": {
+     "en": "December — $800k in sales on $80k of ad spend",
+     "ar": "ديسمبر — مبيعات 800 ألف دولار بإنفاق 80 ألفاً"
+    },
+    "text": {
+     "en": "A Christmas-gift message, broad targeting, and decisions from a live spreadsheet.",
+     "ar": "رسالة هدايا الكريسماس، واستهداف واسع، وقرارات من جدول متابعة مباشر."
+    }
+   }
+  ]
  }
 }

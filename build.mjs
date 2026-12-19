@@ -62,7 +62,21 @@ const ico = {
     rocket: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 4c7 5 10 13 8 24H16C14 17 17 9 24 4z" fill="currentColor"/><circle cx="24" cy="18" r="3.4" fill="#292820"/><path d="M16 28l-7 7 3 1.6 3.4-3.4M32 28l7 7-3 1.6-3.4-3.4M21 31h6l-3 12z" fill="currentColor"/></svg>',
     chart: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="28" width="8" height="14" rx="2" fill="currentColor"/><rect x="18" y="20" width="8" height="22" rx="2" fill="currentColor"/><rect x="30" y="10" width="8" height="32" rx="2" fill="currentColor"/><path d="M6 20l12-9 8 5 14-10m0 0h-8m8 0v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     monitor: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="7" width="38" height="25" rx="4" fill="currentColor"/><path d="M17 42h14M24 32v10" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M13 22l5-5 5 4 8-8" fill="none" stroke="#292820" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    target: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="27" r="15"/><circle cx="21" cy="27" r="8"/><circle cx="21" cy="27" r="2.4" fill="currentColor" stroke="none"/><path d="M21 27 40 8m0 0h-9m9 0v9"/></svg>',
+    globe: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><path d="M6 24h36M9.5 14h29M9.5 34h29"/></svg>',
   },
+  svcIcons: {
+    strategy: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4"/><path d="M6 5h11l-2.6 3.5L17 12H6"/></svg>',
+    social: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4l11 5V5L4 10z"/><path d="M7 14v4.5A1.8 1.8 0 0 0 10.6 20v-4"/></svg>',
+    target: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="7"/><circle cx="11" cy="13" r="3.4"/><path d="M11 13 20 4m0 0h-5m5 0v5"/></svg>',
+    audit: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/><path d="M8 12.8v-2.6M10.5 12.8V8.2M13 12.8V10"/></svg>',
+    manage: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.5 9 4.5-9 4.5-9-4.5z"/><path d="m3.6 12.6 8.4 4.2 8.4-4.2M3.6 16.6 12 20.8l8.4-4.2"/></svg>',
+    web: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M9 20.5h6M12 17v3.5"/></svg>',
+  },
+  play: '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.6v6.8L15.8 12z" fill="currentColor" stroke="none"/></svg>',
+  burst: '<svg class="nx-burst" viewBox="0 0 48 42" aria-hidden="true" focusable="false" fill="none" stroke="#E9C34E" stroke-width="5" stroke-linecap="round"><path d="M5 5l13 9M2 21h16M8 37l11-9"/></svg>',
+  flourish: '<svg class="nx-fl" viewBox="0 0 46 18" aria-hidden="true" focusable="false" fill="none" stroke="#E9C34E" stroke-width="3.6" stroke-linecap="round"><path d="M2 13c8-7 15-9 22-9M13 16c9-6 18-8 31-8"/></svg>',
+  ctaBars: '<svg class="cb-bars" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect x="20" y="96" width="30" height="54" rx="4" fill="rgba(233,195,78,.28)"/><rect x="66" y="74" width="30" height="76" rx="4" fill="rgba(233,195,78,.42)"/><rect x="112" y="50" width="30" height="100" rx="4" fill="rgba(233,195,78,.6)"/><rect x="158" y="24" width="30" height="126" rx="4" fill="#E9C34E"/><path d="M18 84 78 58l44 12 78-44m0 0h-20m20 0v20" fill="none" stroke="#F4E9D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   cup: '<svg class="cup" viewBox="0 0 120 160" aria-hidden="true" focusable="false"><ellipse cx="60" cy="22" rx="40" ry="9" fill="#292820"/><rect x="28" y="12" width="64" height="14" rx="6" fill="#3a382d"/><path d="M26 28h68l-9 118a8 8 0 0 1-8 7H43a8 8 0 0 1-8-7z" fill="#FBF6EA"/><path d="M30 60h60l-2 34H32z" fill="#E9C34E"/></svg>',
   social: {
     mail: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>',
@@ -130,9 +144,10 @@ function layout(l, key, { title, desc, body, ld = [], altPath, ogType = 'website
   const A = (href, label, cur) => `<a href="${href}"${cur ? ' aria-current="page"' : ''}>${esc(T(label, l))}</a>`;
   const dd = (label, items, active) => `<div class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true"${active ? ' data-active="1"' : ''}>${esc(T(label, l))}</button><div class="dd-menu">${items.join('')}</div></div>`;
   const nav = [
+    A(url(l), site.nav.home, key === 'home'),
+    A(url(l, 'about'), site.nav.about, key === 'about'),
     dd(site.nav.services, [A(url(l, 'services'), site.nav.servicesAll, key === 'services'), A(url(l, 'consulting'), site.nav.consulting, key === 'consulting'), A(url(l, 'marketing-management'), site.nav.management, key === 'marketing-management')], isCur('services', 'consulting', 'marketing-management')),
     dd(site.nav.work, [A(url(l, 'work'), site.work.sub.cases, key === 'work' || key.startsWith('work/')), A(url(l, 'work') + '#ads', site.work.sub.ads, false), A(url(l, 'work') + '#websites', site.nav.websites, false), A(url(l, 'work') + '#clients', site.work.sub.clients, false)], key.startsWith('work')),
-    A(url(l, 'about'), site.nav.about, key === 'about'),
     A(url(l, 'insights'), site.nav.insights, isCur('insights')),
     ...(resources.length ? [A(url(l, 'resources'), site.nav.resources, isCur('resources'))] : []),
     A(url(l, 'contact'), site.nav.contact, key === 'contact'),
@@ -196,8 +211,8 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Kalam:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=9">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Kalam:wght@400;700&family=Aref+Ruqaa:wght@700&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css?v=10">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -208,7 +223,7 @@ ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script
 <body>
 <a class="skip" href="#main">${esc(T(site.ui.skip, l))}</a>
 <header class="hdr"><div class="wrap">
-  <a class="brand" href="${url(l)}" aria-label="${esc(T(site.name, l))}">${ico.logoImg}<span>${esc(T(site.name, l))}</span></a>
+  <a class="brand" href="${url(l)}" aria-label="${esc(T(site.name, l))}"><span class="brand-mark" aria-hidden="true">K+Sh</span><span class="brand-txt"><b>${esc(T(site.name, l))}</b><small>${esc(T(site.role, l))}</small></span></a>
   <nav class="nav" id="nav" aria-label="Main">${nav}</nav>
   <div class="tools">
     <a class="btn sm nav-cta" href="${url(l, 'book')}" data-cta="header_book">${ico.cal}<span>${esc(T(site.nav.cta, l))}</span></a>
@@ -221,7 +236,7 @@ ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script
 ${body}
 </main>
 <footer class="ftr"><div class="wrap ftr-in">
-  <a class="brand" href="${url(l)}">${ico.logoImg}<span>${esc(T(site.name, l))}</span></a>
+  <a class="brand" href="${url(l)}"><span class="brand-mark" aria-hidden="true">K+Sh</span><span class="brand-txt"><b>${esc(T(site.name, l))}</b><small>${esc(T(site.role, l))}</small></span></a>
   <nav class="ftr-nav" aria-label="Footer">${footNav}</nav>
   <div class="ftr-soc">${socIcons}</div>
 </div><div class="wrap"><small class="ftr-copy">© ${new Date().getFullYear()} ${esc(T(site.name, l))}. ${esc(T(site.footer.copy, l))}</small></div></footer>
@@ -309,8 +324,7 @@ function formHTML(l, { id, type }) {
   if (!href) return `<div class="wa-card nowa" id="${id}"><p>${esc(T(W.missing, l))}</p>${site.links.email ? `<a class="btn" href="mailto:${esc(site.links.email)}" data-contact="email">${esc(site.links.email)}</a>` : ''}</div>`;
   return `<a class="wa-card" id="${id}" href="${href}" target="_blank" rel="noopener" data-whatsapp="1" data-lead="${type}" data-cta="${type}_whatsapp"><span class="wa-ico">${WA_SVG}</span><span class="wa-txt"><b>${esc(T(W.cta, l))}</b><small>${esc(T(W.hint[type] || W.hint.general, l))}</small></span><span class="wa-go">${ico.arrow}</span></a>`;
 }
-const ctaBand = (l) => `<section class="cta-band"><svg class="cb-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 60V28C140 -4 290 -4 440 22s300 34 440 10 230-28 320-14v42z" fill="currentColor"/></svg><div class="wrap cb-in"><div class="cb-copy"><h2 class="hand">${esc(T(site.home.ctaBandTitle, l))}</h2><p>${esc(T(site.home.ctaBandSub, l))}</p><div class="cta-row"><a class="btn dark" href="${url(l, 'book')}" data-cta="band_book">${esc(T(site.home.ctaBook, l))} ${ico.arrow}</a><a class="btn ghost dark-ghost" href="${url(l, 'audit')}" data-cta="band_audit">${esc(T(site.home.ctaAudit, l))}</a><a class="btn ghost dark-ghost" href="${url(l, 'proposal')}" data-cta="band_proposal">${esc(T(site.home.ctaProposal, l))}</a></div></div><div class="cb-art" aria-hidden="true">${ico.plane}<div class="cb-cup">${ico.cup}<img src="/images/logo.png" width="44" height="44" alt=""></div></div></div></section>`;
-const finalCta = (l) => `<section class="cta-band"><svg class="cb-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 60V28C140 -4 290 -4 440 22s300 34 440 10 230-28 320-14v42z" fill="currentColor"/></svg><div class="wrap cb-in"><div class="cb-copy"><h2 class="hand">${esc(T(site.home.finalTitle, l))}</h2><p>${esc(T(site.home.finalSub, l))}</p><div class="cta-row"><a class="btn dark" href="${url(l, 'book')}" data-cta="home_final_book">${esc(T(site.home.heroCtaPrimary, l))} ${ico.arrow}</a></div></div><div class="cb-art" aria-hidden="true">${ico.plane}<div class="cb-cup">${ico.cup}<img src="/images/logo.png" width="44" height="44" alt=""></div></div></div></section>`;
+const ctaBand = (l) => `<section class="cta-band"><div class="wrap"><div class="cb-card">${ico.ctaBars}<div class="cb-copy"><h2>${goldPhrase(T(site.home.ctaBandTitle, l), T(site.home.ctaBandHi, l))}</h2><p>${esc(T(site.home.ctaBandSub, l))}</p></div><div class="cb-btns"><a class="btn gold" href="${url(l, 'book')}" data-cta="band_book">${ico.cal}<span>${esc(T(site.home.heroCtaPrimary, l))}</span>${ico.arrow}</a><a class="btn cb-outline" href="${url(l, 'contact')}" data-cta="band_contact"><span>${esc(T(site.home.ctaDiscuss, l))}</span></a></div></div></div></section>`;
 const faqBlock = (F, l) => `<h2>${esc(T(F.faqTitle, l))}</h2>${F.faq.map((q) => `<details><summary>${esc(T(q.q, l))}</summary><p>${esc(T(q.a, l))}</p></details>`).join('')}`;
 const ulPlain = (arr, l) => `<ul class="plain big">${T(arr, l).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 const waHref = (extra = '') => (site.links.whatsapp ? `https://wa.me/${site.links.whatsapp.replace(/\D/g, '')}${extra}` : '');
@@ -331,59 +345,42 @@ for (const l of LANGS) {
     const fillT = (s) => String(s).replace('{brands}', brandN).replace('{markets}', marketsN).replace('{sites}', websites.length);
     const countBig = (s) => { const m = /^(\+?)(\d+)([\s\S]*)$/.exec(String(s)); return m ? `${esc(m[1])}<span class="count" data-count="${m[2]}">${m[2]}</span>${esc(m[3])}` : esc(s); };
     const body = `
-<section class="hero">
+<section class="hero nx-hero">
   <div class="hr-in">
     <div class="hr-copy">
-      <p class="hr-eyebrow">${esc(T(H.hello, l))}</p>
-      <h1>${hlPhrase(T(H.positioning, l), T(H.highlight, l))}${ico.spark}</h1>
-      <span class="hr-rule" aria-hidden="true"></span>
-      <p class="hr-aud">${esc(T(H.heroAud, l))}</p>
+      <h1 class="nx-h1">${esc(T(H.heroTitleA, l))}<span class="nx-hand-line">${ico.burst}<span class="nx-hand">${esc(T(H.heroTitleHand, l))}</span></span></h1>
+      <p class="nx-lead">${esc(T(H.heroLead, l))}</p>
+      <div class="cta-row"><a class="btn gold" href="${url(l, 'book')}" data-cta="hero_book">${ico.cal}<span>${esc(T(H.heroCtaPrimary, l))}</span>${ico.arrow}</a><a class="btn outline" href="${url(l, 'work')}" data-cta="hero_work">${ico.play}<span>${esc(T(H.cta, l))}</span></a></div>
       <p class="hr-note">${esc(T(H.heroNote, l))}</p>
-      <div class="cta-row"><a class="btn gold" href="${url(l, 'book')}" data-cta="hero_book">${ico.cal}<span>${esc(T(H.heroCtaPrimary, l))}</span></a><a class="btn outline" href="#results" data-cta="hero_results"><span>${esc(T(H.heroCtaSecondary, l))}</span>${ico.arrow}</a></div>
     </div>
-    <div class="hr-art">
-      <div class="hr-orb" aria-hidden="true"></div>
-      <img class="hr-photo" src="/images/karma-hero.webp" width="820" height="1020" alt="${esc(T(site.name, l))}, ${esc(T(site.role, l))}" fetchpriority="high">
+    <div class="hr-art nx-art">
+      <svg class="nx-swoosh" viewBox="0 0 560 560" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M560 110C475 300 385 435 185 520 95 558 25 560 0 560h560z" fill="#E9C34E"/></svg>
+      <img class="hr-photo nx-photo" src="/images/karma-hero.webp" width="820" height="1020" alt="${esc(T(site.name, l))}, ${esc(T(site.role, l))}" fetchpriority="high">
+      <span class="nx-annot hand" aria-hidden="true">${esc(T(H.heroHand, l))}</span>
     </div>
   </div>
 </section>
-<section class="sec" style="padding:0 0 3rem"><div class="wrap"><ul class="stats">${H.stats.map((s) => `<li><span class="st-ico">${ico.statIcons[s.icon] || ''}</span><span><b>${countBig(fillT(T(s.big, l)))}</b><small>${esc(fillT(T(s.small, l)))}</small></span></li>`).join('')}</ul></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="sec-title" style="text-align:center">${esc(T(H.selectedClients, l))}</h2>${logoMarquee(l, clients)}<p style="margin-top:1rem;text-align:center"><a class="btn ghost" href="${url(l, 'work')}#clients">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
-<section class="sec alt"><div class="wrap">
-  <h2 class="sec-title">${esc(T(H.pillarsTitle, l))}</h2>
-  <p class="lead" style="margin-top:.6rem">${esc(T(H.offerLead, l))}</p>
-  <div class="svc6">${H.offer.map((o) => `<article class="svc6-item"><span class="o-ico" aria-hidden="true">${esc(o.icon)}</span><h3>${esc(T(o.t, l))}</h3><p>${esc(T(o.d, l))}</p></article>`).join('')}</div>
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <h2 class="sec-title">${esc(T(H.sitesTitle, l))}</h2>
-  <p class="lead" style="margin-top:.6rem">${esc(fillT(T(H.sitesLead, l)))}</p>
-  <div class="grid2" style="margin-top:1.2rem">${websites.map((w, i) => `<a class="site-row" href="${esc(w.url)}" target="_blank" rel="noopener">${w.logo ? `<img src="${w.logo}" width="56" height="56" loading="lazy" alt="">` : `<span class="sico big" style="background:${PAL[i % PAL.length]}" aria-hidden="true">${esc(T(w.name, 'en').trim().charAt(0))}</span>`}<div><h3>${esc(T(w.name, l))}</h3><p>${esc(T(w.desc, l))}</p><small dir="ltr">${esc(w.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</small></div></a>`).join('')}</div>
+<section class="nx-strip-sec"><div class="wrap"><div class="nx-strip">
+  <div class="nx-trusted"><small>${esc(T(H.trusted, l))}</small><b>${esc(T(H.trustedBig, l).replace('{n}', brandN))}</b></div>
+  ${H.stats.map((s) => `<div class="nx-stat"><span class="nx-stat-ico">${ico.statIcons[s.icon] || ''}</span><span><b dir="ltr">${countBig(T(s.big, l))}</b><small>${esc(T(s.small, l))}</small></span></div>`).join('')}
+  <div class="nx-logos">${['veralex', 'bond-clinic', 'nawa', 'tres-jolie'].map((id) => { const c = client(id); return c && c.logo ? `<img src="${c.logo}" loading="lazy" alt="${esc(nm(c, l))}">` : ''; }).join('')}</div>
+</div></div></section>
+<section class="sec nx-marquee-sec"><div class="wrap"><h2 class="nx-title">${ico.flourish}<span>${esc(T(H.selectedClients, l))}</span>${ico.flourish}</h2>${logoMarquee(l, clients)}<p class="nx-center"><a class="btn ghost" href="${url(l, 'work')}#clients">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
+<section class="sec nx-svc-sec"><div class="wrap">
+  <h2 class="nx-title">${ico.flourish}<span>${esc(T(H.pillarsTitle, l))}</span>${ico.flourish}</h2>
+  <div class="nx-svc">${H.offer.map((o) => `<a class="nx-svc-card" href="${o.href.includes('#') ? url(l, o.href.split('#')[0]) + '#' + o.href.split('#')[1] : url(l, o.href)}"><span class="nx-svc-ico">${ico.svcIcons[o.icon] || ''}</span><h3>${esc(T(o.t, l))}</h3><p>${esc(T(o.d, l))}</p><span class="nx-svc-go">${ico.arrow}</span></a>`).join('')}</div>
 </div></section>
 <section class="sec" id="results"><div class="wrap">
-  <h2 class="sec-title">${esc(T(H.casesTitle, l))}</h2>
-  <p class="lead" style="margin-top:.6rem">${esc(T(H.casesLead, l))}</p>
-  <div class="spend-badge"><span class="spend-num">${esc(T(H.totalSpend, l))}</span><span class="spend-txt"><b>${esc(T(H.totalSpendLabel, l))}</b><small>${esc(T(H.totalSpendNote, l))}</small></span></div>
-  <div class="fw-cards">${['daro', 'december-800k', 'dtc-jewelry'].map((s) => { const c = cases.find((x) => x.slug === s); return c ? caseCardPlay(c, l) : ''; }).join('')}</div>
-  <div class="proof">${H.proof.map((p) => `<div class="proof-card"><b>${esc(T(p.big, l))}${T(p.unit, l) ? ` <small>${esc(T(p.unit, l))}</small>` : ''}</b><p class="proof-who">${esc(T(p.who, l))}</p><p>${esc(T(p.text, l))}</p></div>`).join('')}</div>
-  <p style="margin-top:1.4rem"><a class="btn ghost" href="${url(l, 'work')}">${esc(T(H.viewAllCases, l))} ${ico.arrow}</a></p>
+  <h2 class="nx-title">${ico.flourish}<span>${esc(T(H.casesTitle, l))}</span>${ico.flourish}</h2>
+  <p class="nx-cases-lead">${esc(T(H.casesLead, l))}</p>
+  <div class="nx-cases">${H.caseCards.map((cc) => { const c = cases.find((x) => x.slug === cc.slug); if (!c) return ''; const scr = (c.screens || [])[0]; const cap = scr && scr.caption ? T(scr.caption, l) : ''; return `<a class="nx-case" href="${url(l, 'work', c.slug)}">${scr ? `<span class="nx-case-img"><img src="${scr.src}" loading="lazy" alt="${esc(cap)}"></span>` : ''}<span class="nx-case-body"><b>${esc(T(cc.head, l))}</b><small>${esc(T(cc.text, l))}</small>${cap ? `<span class="nc-cap">${esc(cap)}</span>` : ''}<span class="nc-more">${esc(T(site.work.readCase, l))} ${ico.arrow}</span></span></a>`; }).join('')}</div>
+  <p class="nx-center"><a class="btn ghost" href="${url(l, 'work')}">${esc(T(H.viewAllCases, l))} ${ico.arrow}</a></p>
 </div></section>
-<section class="sec alt"><div class="wrap">
-  <h2 class="sec-title">${esc(T(H.sectorsTitle, l))}</h2>
-  <p class="lead" style="margin-top:.6rem">${esc(T(H.sectorsLead, l))}</p>
-  <div class="sectors">${H.sectors.map((g) => `<div class="sector"><div class="sec-ico" aria-hidden="true">${esc(g.icon)}</div><h3>${esc(T(g.t, l))}</h3><p>${esc(T(g.d, l))}</p>${T(g.case, l) ? `<p class="sec-case">${esc(T(g.case, l))}</p>` : ''}<p class="sec-all"><b>${esc(T(H.sectorsAll, l))}</b></p>${logoGrid(l, clients.filter((c) => c.group === g.id))}</div>`).join('')}</div>
-</div></section>
-<section class="sec"><div class="wrap">
-  <h2 class="sec-title">${esc(T(H.approachTitle, l))}</h2>
-  <p class="lead" style="margin-top:.6rem">${esc(T(H.approachLead, l))}</p>
-  <ol class="visual-steps">${H.approach.map((s, i) => `<li><span class="vs-n">${i + 1}</span><b>${esc(T(s.t, l))}</b><span>${esc(T(s.d, l))}</span></li>`).join('')}</ol>
-</div></section>
-<section class="sec alt"><div class="wrap">
-  <div class="about-simple">
-    <h2 class="sec-title">${esc(T(H.aboutTitle, l))}</h2>
-    <p class="prose" style="margin-top:.8rem">${esc(T(H.aboutText, l))}</p>
-  </div>
-</div></section>
-${finalCta(l)}`;
+<section class="sec nx-about-sec"><div class="wrap"><div class="nx-about">
+  <div class="nx-about-art"><img src="/images/karma-about.webp" width="760" height="900" loading="lazy" alt="${esc(T(site.name, l))}"></div>
+  <div class="nx-about-copy"><h2>${esc(T(H.aboutTitle, l))}</h2><p>${esc(T(H.aboutText, l))}</p><a class="more nx-about-link" href="${url(l, 'about')}">${esc(T(H.aboutCta, l))} ${ico.arrow}</a></div>
+</div></div></section>
+${ctaBand(l)}`;
     add(l, 'home', url(l), layout(l, 'home', {
       title: T(H.title, l), desc: T(H.description, l), body, altPath: alt(),
       ld: [personLD(l), { '@context': 'https://schema.org', '@type': 'WebSite', name: T(site.name, l), url: BASE + url(l), inLanguage: l }],
