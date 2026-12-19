@@ -65,14 +65,6 @@ const ico = {
     target: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="27" r="15"/><circle cx="21" cy="27" r="8"/><circle cx="21" cy="27" r="2.4" fill="currentColor" stroke="none"/><path d="M21 27 40 8m0 0h-9m9 0v9"/></svg>',
     globe: '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><path d="M6 24h36M9.5 14h29M9.5 34h29"/></svg>',
   },
-  svcIcons: {
-    strategy: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4"/><path d="M6 5h11l-2.6 3.5L17 12H6"/></svg>',
-    social: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4l11 5V5L4 10z"/><path d="M7 14v4.5A1.8 1.8 0 0 0 10.6 20v-4"/></svg>',
-    target: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="7"/><circle cx="11" cy="13" r="3.4"/><path d="M11 13 20 4m0 0h-5m5 0v5"/></svg>',
-    audit: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/><path d="M8 12.8v-2.6M10.5 12.8V8.2M13 12.8V10"/></svg>',
-    manage: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.5 9 4.5-9 4.5-9-4.5z"/><path d="m3.6 12.6 8.4 4.2 8.4-4.2M3.6 16.6 12 20.8l8.4-4.2"/></svg>',
-    web: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M9 20.5h6M12 17v3.5"/></svg>',
-  },
   play: '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.6v6.8L15.8 12z" fill="currentColor" stroke="none"/></svg>',
   burst: '<svg class="nx-burst" viewBox="0 0 48 42" aria-hidden="true" focusable="false" fill="none" stroke="#E9C34E" stroke-width="5" stroke-linecap="round"><path d="M5 5l13 9M2 21h16M8 37l11-9"/></svg>',
   flourish: '<svg class="nx-fl" viewBox="0 0 46 18" aria-hidden="true" focusable="false" fill="none" stroke="#E9C34E" stroke-width="3.6" stroke-linecap="round"><path d="M2 13c8-7 15-9 22-9M13 16c9-6 18-8 31-8"/></svg>',
@@ -89,6 +81,16 @@ const ico = {
   spark: '<svg class="doodle d-spark" viewBox="0 0 40 40" aria-hidden="true" focusable="false" fill="none" stroke="#E9C34E" stroke-width="3.4" stroke-linecap="round"><path d="M6 10l10 4M4 24l11-2M22 4l4 10"/></svg>',
   heart: '<svg class="doodle d-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z" fill="#292820"/></svg>',
   logoImg: '<img src="/images/logo.png" alt="" width="44" height="44">',
+};
+
+// service-card photos (existing repo images, keyed by offer icon)
+const svcImgs = {
+  strategy: '/images/karma-thinking.webp',
+  social: '/images/reports/smokey-woods-instagram-insights.webp',
+  target: '/images/reports/google-ads-account1-overview-clean.webp',
+  audit: '/images/reports/audit-part-two-ads-manager-july-2024.webp',
+  manage: '/images/dashboards/d1.webp',
+  web: '/images/og-image.jpg',
 };
 
 // ---------- visuals ----------
@@ -212,7 +214,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Kalam:wght@400;700&family=Aref+Ruqaa:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=10">
+<link rel="stylesheet" href="/assets/css/style.css?v=11">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 ${gaHead}
 ${pxHead}
@@ -368,7 +370,7 @@ for (const l of LANGS) {
 <section class="sec nx-marquee-sec"><div class="wrap"><h2 class="nx-title">${ico.flourish}<span>${esc(T(H.selectedClients, l))}</span>${ico.flourish}</h2>${logoMarquee(l, clients)}<p class="nx-center"><a class="btn ghost" href="${url(l, 'work')}#clients">${esc(T(H.allClients, l))} ${ico.arrow}</a></p></div></section>
 <section class="sec nx-svc-sec"><div class="wrap">
   <h2 class="nx-title">${ico.flourish}<span>${esc(T(H.pillarsTitle, l))}</span>${ico.flourish}</h2>
-  <div class="nx-svc">${H.offer.map((o) => `<a class="nx-svc-card" href="${o.href.includes('#') ? url(l, o.href.split('#')[0]) + '#' + o.href.split('#')[1] : url(l, o.href)}"><span class="nx-svc-ico">${ico.svcIcons[o.icon] || ''}</span><h3>${esc(T(o.t, l))}</h3><p>${esc(T(o.d, l))}</p><span class="nx-svc-go">${ico.arrow}</span></a>`).join('')}</div>
+  <div class="nx-svc">${H.offer.map((o) => `<a class="nx-svc-card" href="${o.href.includes('#') ? url(l, o.href.split('#')[0]) + '#' + o.href.split('#')[1] : url(l, o.href)}">${svcImgs[o.icon] ? `<span class="nx-svc-img"><img src="${svcImgs[o.icon]}" alt="" loading="lazy"></span>` : ''}<h3>${esc(T(o.t, l))}</h3><p>${esc(T(o.d, l))}</p><span class="nx-svc-go">${ico.arrow}</span></a>`).join('')}</div>
 </div></section>
 <section class="sec" id="results"><div class="wrap">
   <h2 class="nx-title">${ico.flourish}<span>${esc(T(H.casesTitle, l))}</span>${ico.flourish}</h2>
